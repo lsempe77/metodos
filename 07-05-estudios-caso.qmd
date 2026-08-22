@@ -1,0 +1,89 @@
+# Estudios de caso y análisis histórico comparado {#sec-estudios-caso}
+
+<!-- PENDIENTE Ronda 8: expandir a 4.500 palabras. Agregar: Skocpol y Moore en detalle, comparación sincrónica vs. diacrónica, uso de fuentes históricas y crítica documental, el debate sobre inferencia en N pequeño. -->
+
+## "Es solo un caso"
+
+El estudio de caso tiene mala fama en ciertos círculos: *"Ah, es solo un caso, no se puede generalizar."* Quien dice eso suele confundir dos cosas distintas.
+
+Un buen estudio de caso no busca generalización estadística. Busca **generalización analítica**: testear, refinar o generar teoría a partir de un análisis profundo [@george2005]. Nadie critica a un físico por estudiar un solo electrón.
+
+## La tradición histórica comparada
+
+Desde Tocqueville hasta Skocpol, Barrington Moore y Pierson, el análisis histórico comparado es una de las tradiciones más ricas de las ciencias sociales [@mahoney2015]. Compara un número pequeño de casos —países, revoluciones, transiciones— para identificar patrones causales.
+
+### Estrategias clásicas de Mill
+
+**Método de la concordancia:** casos con resultados similares, ¿qué tienen en común?
+
+- Francia, Rusia y China tuvieron revoluciones sociales. Las tres tenían estados agrarios burocráticos con crisis fiscales. → La crisis fiscal del estado agrario es condición de la revolución.
+
+**Método de la diferencia:** casos similares con resultados diferentes, ¿qué los distingue?
+
+- Argentina y Uruguay son similares en muchas cosas, pero tuvieron transiciones democráticas diferentes. ¿Qué difiere? El rol de los militares en la economía.
+
+**Método combinado:** primero identifica lo común entre casos positivos, luego verifica que eso no esté presente en los casos negativos.
+
+::: {.callout-note}
+## Para recordar
+
+Los métodos de Mill son **eliminativos**: buscan descartar explicaciones alternativas. Son lógicamente potentes, pero asumen que las causas son únicas y aditivas. QCA (@sec-qca) supera esa limitación al permitir combinaciones causales y equifinalidad.
+:::
+
+## Coyuntura crítica y dependencia de la trayectoria
+
+- **Coyuntura crítica:** un momento donde se toma una decisión, u ocurre un evento, que cierra caminos y abre otros. Después de ese punto la trayectoria se traba. Son breves, pero sus efectos duran décadas o siglos.
+- **Dependencia de la trayectoria (*path dependence*):** las decisiones del pasado limitan las opciones del presente. Una vez elegido un camino, los costos de cambiar se incrementan, lo que hace que la trayectoria se autorrefuerce.
+
+**Ejemplo:** la decisión de Bolivia de nacionalizar el estaño en 1952 creó una dependencia de trayectoria en su modelo económico que condicionó las opciones de reforma durante décadas. La estructura de la COMIBOL, los sindicatos mineros y la relación Estado-economía quedaron trabados en un patrón que solo se rompió con el shock de 1985.
+
+**Otro ejemplo:** ¿por qué América Latina tiene tanta desigualdad? Una explicación influyente apunta a las instituciones coloniales —la encomienda, la hacienda, las economías extractivas— que crearon patrones de distribución persistentes siglos después. Eso es dependencia de trayectoria a escala regional.
+
+## Secuencia y timing
+
+El **orden** de los eventos importa:
+
+- **Secuencia:** no es lo mismo industrializarse antes que democratizarse, como en Europa occidental, que democratizarse antes que industrializarse, como en buena parte de América Latina. El orden cambia los resultados.
+- **Timing:** una reforma agraria en los años cincuenta tiene efectos distintos que la misma reforma en los dos mil, porque el contexto global es otro.
+- **Coyunturas:** cuando múltiples procesos convergen en un momento, los efectos pueden ser mayores que la suma de las partes.
+
+## Tipos de estudio de caso
+
+| Tipo | Propósito | Ejemplo | Cuándo elegirlo |
+|---|---|---|---|
+| **Típico** | Representa un fenómeno común | Una escuela pública urbana promedio | Quieres entender un proceso normal |
+| **Desviante** | Se aparta de lo esperado | Un país pobre con alta expectativa de vida (Costa Rica) | Quieres entender por qué algo "no debería" pasar |
+| **Crucial** (*least likely*) | Si la teoría funciona aquí, funciona en todos lados | Corrupción en Dinamarca | Quieres un test fuerte de la teoría |
+| **Crucial** (*most likely*) | Si la teoría falla aquí, falla en todos lados | Cooperación entre países en guerra | Quieres refutar una teoría |
+| **Exploratorio** | Abrir un tema nuevo | Primeras investigaciones sobre ciberacoso | No hay teoría previa |
+| ***Pathway*** | Ilustrar un mecanismo causal | Cómo una política se implementa en el terreno | Complementar análisis cuantitativo |
+
+La selección del caso merece capítulo propio: ver @sec-seleccion-casos.
+
+## Cómo estructurar un estudio de caso riguroso
+
+1. **Justificación de la selección.** ¿Por qué este caso y no otro? ¿Qué tipo de caso es?
+2. **Teoría explícita.** ¿Qué teoría estás testeando, refinando o generando?
+3. **Predicciones observables.** ¿Qué esperarías encontrar si la teoría es correcta?
+4. **Evidencia múltiple.** Triangula fuentes: documentos, entrevistas, datos, observación.
+5. **Explicaciones alternativas.** Considera y descarta, o no, las teorías rivales.
+6. **Implicaciones más allá del caso.** ¿Qué aprendimos para la teoría general?
+
+## ¿Cómo elegir entre los métodos comparados?
+
+| Tu pregunta es sobre… | Método sugerido | N típico |
+|---|---|---|
+| ¿Cuál es el efecto promedio de X? | Regresión o evaluación de impacto (@sec-impacto) | 100+ |
+| ¿Qué combinaciones de condiciones producen Y? | QCA (@sec-qca) | 10-50 |
+| ¿Cómo funciona el mecanismo causal? | Process tracing (@sec-process-tracing) | 1-3 |
+| ¿Qué patrones emergen al comparar trayectorias históricas? | Análisis histórico comparado | 3-10 |
+| ¿Cómo se experimenta un fenómeno desde adentro? | Estudio de caso o etnografía (@sec-etnografia) | 1 |
+| ¿Hay un patrón general **y** cómo opera en casos específicos? | Análisis anidado (@sec-mixtos) | N grande + 1-3 casos |
+
+::: {.callout-tip}
+## Ejercicio
+
+1. Clasifica tu caso según la tipología de arriba: ¿típico, desviante, crucial, exploratorio? Escribe el argumento que justifica esa clasificación.
+2. Identifica una coyuntura crítica en la historia de tu caso. ¿Qué caminos se cerraron ahí? ¿Qué habría pasado si la decisión hubiera sido otra?
+3. Escribe las dos explicaciones rivales más plausibles a la tuya. Si no se te ocurre ninguna, no has leído lo suficiente.
+:::

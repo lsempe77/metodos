@@ -1,0 +1,22 @@
+# Codificación y análisis temático {#sec-codificacion}
+
+<!-- ESQUELETO — Ronda 8. Objetivo: 5.000 palabras.
+DOCTRINA D3: mismo nivel de exigencia técnica que los capítulos cuantitativos.
+Contenido planificado:
+- Braun & Clarke 2006 paso a paso, y su propia corrección posterior (2019)
+  sobre el uso mecánico de su método
+- Ciclos de codificación (Saldaña): primera y segunda vuelta
+- Codificación inductiva vs. deductiva vs. híbrida
+- El libro de códigos: estructura, definiciones, ejemplos, contraejemplos
+- Acuerdo intercodificador: cuándo tiene sentido calcular kappa
+  y cuándo es teatro positivista aplicado a datos que no lo requieren
+- Saturación: qué significa realmente y por qué se abusa del término
+  (Small 2009 sobre el número mágico de entrevistas)
+- Software: NVivo, Atlas.ti, Taguette, y por qué el software no analiza por ti
+-->
+
+## Codificar no es resaltar frases bonitas
+
+El error más común en el análisis cualitativo es confundir la codificación con la ilustración: buscar en las transcripciones las citas que confirman lo que ya se pensaba y presentarlas como hallazgo.
+
+Un análisis temático riguroso es tan sistemático como una regresión, y tiene su propia forma de salir mal. Este capítulo trata sobre esas formas.

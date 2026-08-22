@@ -1,0 +1,144 @@
+# QCA y métodos configuracionales {#sec-qca}
+
+<!-- PENDIENTE Ronda 8: expandir a 5.000 palabras. Agregar: análisis de necesidad en detalle, parámetros de ajuste (consistencia, cobertura, PRI), residuos lógicos y las tres soluciones, robustez, críticas al método. -->
+
+## ¿Y si el problema no es cuánto sino cómo?
+
+La mayoría de los manuales de metodología se concentran en dos mundos: el cuantitativo —regresiones, encuestas, números— y el cualitativo —entrevistas, etnografía, palabras—. Pero hay un tercer universo de métodos que vive en la intersección, y que es especialmente poderoso para las preguntas que las ciencias sociales realmente se hacen.
+
+Son métodos que no buscan "¿cuál es el efecto promedio de X sobre Y?", sino "¿qué combinación de condiciones produce un resultado?". Si no los conoces, te estás perdiendo de mucho.
+
+Estos métodos parten de una premisa fundamental: **la causalidad social es compleja.** No es aditiva, no es uniforme y no es lineal. El aparato conceptual que los sostiene —necesidad, suficiencia, equifinalidad— se desarrolla en @sec-causalidad-smalln.
+
+## QCA: Análisis Cualitativo Comparativo
+
+### La pregunta que QCA responde
+
+La regresión te dice: "en promedio, un año más de educación aumenta el ingreso en $X." Pero muchos fenómenos sociales no funcionan así. No hay un solo factor que cause el resultado. Hay **combinaciones de factores** que, juntos, producen un resultado.
+
+**QCA** (Qualitative Comparative Analysis), desarrollado por Charles Ragin [-@ragin2008], analiza exactamente eso: ¿qué combinaciones de condiciones son necesarias y/o suficientes para producir un resultado?
+
+### Ejemplo
+
+¿Por qué algunos movimientos sociales logran cambios políticos y otros no? No es solo el tamaño. No es solo el liderazgo. No es solo el contexto político. Es la **combinación:**
+
+- Movimiento grande + liderazgo unificado + apertura política → Cambio ✅
+- Movimiento grande + liderazgo fragmentado + apertura política → No cambio ❌
+- Movimiento pequeño + liderazgo unificado + crisis económica → Cambio ✅
+
+QCA te permite identificar estas configuraciones causales de forma sistemática.
+
+### Los conceptos clave del QCA
+
+Antes de hablar de cómo funciona, necesitas entender la lógica **conjuntista** (de conjuntos) que lo sustenta. QCA no piensa en correlaciones sino en relaciones entre conjuntos:
+
+- **Condición necesaria:** Si siempre que hay resultado ($Y$) también hay condición ($X$), entonces $X$ es necesaria para $Y$. Formalmente: $Y \subseteq X$. Ejemplo: ¿Es la crisis económica necesaria para las revoluciones? Si no hay revolución sin crisis económica previa, sí.
+
+- **Condición suficiente:** Si siempre que hay condición ($X$) también hay resultado ($Y$), entonces $X$ es suficiente para $Y$. Formalmente: $X \subseteq Y$. Ejemplo: ¿Es tener petróleo suficiente para ser país rico? No, porque hay países con petróleo que no son ricos.
+
+- **INUS condition:** Una condición que es insuficiente pero necesaria como parte de una combinación que es innecesaria pero suficiente. Suena complicado, pero es exactamente lo que QCA busca: condiciones que por sí solas no producen el resultado, pero que son parte de una "receta" que sí lo produce.
+
+### Tres tipos de QCA
+
+| Tipo | Codificación | Cuándo usarlo | Ejemplo |
+|---|---|---|---|
+| **csQCA** (crisp-set) | 0 o 1 (presente/ausente) | Condiciones claramente binarias | Democracia sí/no |
+| **mvQCA** (multi-value) | Categorías (0, 1, 2...) | Condiciones con más de dos categorías | Tipo de régimen (democracia, autoritarismo, híbrido) |
+| **fsQCA** (fuzzy-set) | 0 a 1 (grado de pertenencia) | Condiciones graduales | Grado de democratización (0.2, 0.6, 0.9) |
+
+### Cómo funciona (paso a paso)
+
+1. **Defines tus condiciones** (variables independientes) y tu resultado.
+2. **Codificas los casos** en presencia/ausencia (csQCA) o en grados de pertenencia (fsQCA). En fsQCA, la **calibración** es crucial: decides qué significa ser "plenamente dentro" (1), "plenamente fuera" (0), y el "punto de cruce" (0.5). Esto requiere conocimiento sustantivo, no es mecánico.
+3. **Analizas condiciones necesarias** antes de la suficiencia. Una condición es necesaria si su consistencia supera 0.9.
+4. **Construyes una tabla de verdad** con todas las combinaciones posibles.
+5. **Minimizas** lógicamente para encontrar las combinaciones más parsimoniosas que explican el resultado.
+
+```{r}
+#| label: fig-qca-venn
+#| fig-cap: "Lógica conjuntista del QCA: el resultado ocurre en la intersección de condiciones"
+#| echo: false
+#| message: false
+
+library(tidyverse)
+library(ggforce)
+
+circles <- tibble(
+  x = c(0, 1.2, 0.6),
+  y = c(0, 0, 0.9),
+  r = c(1, 1, 1),
+  condicion = c("Liderazgo\nunificado", "Apertura\npolítica", "Movilización\namplia")
+)
+
+ggplot() +
+  geom_circle(data = circles, aes(x0 = x, y0 = y, r = r, fill = condicion),
+              alpha = 0.2, linewidth = 0.8, color = "gray30") +
+  annotate("text", x = 0.6, y = 0.25, label = "CAMBIO\nPOLÍTICO",
+           fontface = "bold", size = 4, color = "#2C3E50") +
+  geom_text(data = circles, aes(x = x + c(-0.6, 0.6, 0), 
+                                 y = y + c(-0.6, -0.6, 0.7),
+                                 label = condicion),
+            size = 3.5, fontface = "bold") +
+  coord_fixed() +
+  theme_void() +
+  theme(legend.position = "none") +
+  scale_fill_manual(values = c("#3498DB", "#E74C3C", "#2ECC71"))
+```
+
+### La calibración: donde el arte se encuentra con la ciencia
+
+En fsQCA, la **calibración** es probablemente la decisión más importante (y más debatida). Estás transformando datos brutos en grados de pertenencia a un conjunto. @schneider2012 dedican un capítulo entero a esto, y con razón.
+
+**Tres anclas de calibración:**
+
+- **Plenamente dentro (1.0):** El valor a partir del cual un caso es claramente miembro del conjunto. Ej.: PIB per cápita > $40,000 = "plenamente país rico."
+- **Punto de cruce (0.5):** El umbral de máxima ambigüedad. Ej.: PIB per cápita = $15,000.
+- **Plenamente fuera (0.0):** El valor a partir del cual un caso claramente no es miembro. Ej.: PIB per cápita < $3,000.
+
+::: {.callout-warning}
+## Cuidado con la calibración mecánica
+
+Algunos investigadores calibran usando percentiles (P25, P50, P75) sin justificación sustantiva. Esto es un error grave. La calibración debe basarse en **conocimiento del caso**, no en la distribución estadística. Si el 75% de tus países son democracias, eso no significa que el P75 sea el umbral de "plenamente democrático."
+:::
+
+### ¿Cuándo usar QCA?
+
+- **Número intermedio de casos** (10-50 es el rango ideal). Muy pocos para regresión, muchos para un estudio de caso individual.
+- **Causalidad conjuntural:** Crees que el resultado depende de combinaciones, no de variables aisladas.
+- **Equifinalidad:** Sospechas que hay múltiples caminos hacia el mismo resultado.
+- **Asimetría causal:** La presencia de un factor causa X, pero su ausencia no necesariamente causa no-X.
+- **Conocimiento profundo de los casos:** QCA no es un método "mecánico". Necesitas entender cada caso.
+
+### Limitaciones
+
+- Sensible a las decisiones de calibración (especialmente fsQCA).
+- No maneja bien la incertidumbre y el error aleatorio.
+- Requiere buen conocimiento de los casos (no es un método "mecánico").
+- La comunidad de usuarios es aún pequeña, lo que puede dificultar la publicación en algunas revistas.
+- **Problema de los residuos lógicos (*logical remainders*):** Combinaciones teóricamente posibles pero sin casos empíricos. ¿Qué haces con ellas? Las tres soluciones (conservadora, parsimoniosa, intermedia) dan resultados diferentes.
+- Sensible a la adición o eliminación de casos.
+
+### Software
+
+- **fsQCA** (el software original de Ragin, gratuito).
+- **QCA package en R** (más flexible, más actualizado). También `SetMethods`.
+- **TOSMANA** (para csQCA).
+
+### Errores frecuentes en QCA
+
+| Error | Por qué es problemático | Solución |
+|---|---|---|
+| Calibrar con percentiles sin justificación | No tiene base teórica | Usar umbrales sustantivos con argumentación |
+| No analizar necesidad antes de suficiencia | Puedes perder condiciones necesarias | Siempre hacer el análisis de necesidad primero |
+| Incluir demasiadas condiciones con pocos casos | Tabla de verdad con demasiados residuos | Regla: máximo $k$ condiciones con $2^k$ filas manejables |
+| Ignorar la consistencia y cobertura | Reportar solo las soluciones | Siempre reportar ambos parámetros |
+| No discutir los residuos lógicos | Las tres soluciones pueden ser muy diferentes | Reportar y justificar la solución elegida |
+
+::: {.callout-tip}
+## Ejercicio
+
+1. ¿Hay múltiples caminos que podrían llevar al resultado que estudias? Si la respuesta es sí, QCA puede ser tu método. Identifica 3-4 condiciones potenciales y 10-15 casos analizables.
+2. Construye tu tabla de verdad a mano, sin software. Vas a descubrir rápido si tienes demasiadas condiciones para tus casos.
+3. Para cada condición, escribe el umbral de calibración y **el argumento sustantivo que lo justifica**. Si el único argumento es "usé el percentil 50", vuelve a empezar.
+:::
+

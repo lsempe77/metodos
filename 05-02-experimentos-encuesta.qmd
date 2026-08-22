@@ -1,0 +1,20 @@
+# Experimentos de encuesta y viñetas {#sec-experimentos-encuesta}
+
+<!-- ESQUELETO — Ronda 9. Objetivo: 4.000 palabras.
+Contenido planificado:
+- Por qué preguntar directamente falla en temas sensibles
+- Experimentos de lista (list experiments) y su análisis
+- Conjoint: diseño, supuestos, interpretación de AMCE
+- Viñetas factoriales y viñetas de anclaje
+- Experimentos de priming y de encuadre
+- Deseabilidad social: qué mitiga y qué no
+- Potencia en experimentos de encuesta (conecta con @sec-pvalor)
+- Validez externa de muestras en línea y paneles comerciales
+- Ejemplos con LAPOP y Latinobarómetro
+-->
+
+## Nadie te va a decir que discrimina
+
+Pregunta directa: "¿usted discriminaría a un vecino por su origen étnico?". Resultado: 2%. Realidad: bastante más.
+
+El problema no es que la gente mienta. Es que preguntar de frente sobre normas socialmente sancionadas mide otra cosa: mide qué respuesta considera aceptable el encuestado. Los experimentos de encuesta existen para rodear ese obstáculo con diseño en lugar de con ingenuidad.

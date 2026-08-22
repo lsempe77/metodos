@@ -1,0 +1,20 @@
+# Conceptualización y medición {#sec-medicion}
+
+<!-- ESQUELETO — Ronda 11. Objetivo: 5.000 palabras.
+Contenido planificado:
+- Del concepto al indicador: la escalera de abstracción
+- Validez de contenido, de constructo y de criterio
+- Confiabilidad; por qué el alfa de Cronbach es mal indicador y qué usar (omega)
+- Escalas Likert: ¿ordinal o intervalar? Cuándo importa de verdad
+- Invarianza de medición: sin ella, comparar países o grupos es inválido
+- Flake & Fried 2020: la crisis de validez de medición
+- Conceptualización en la tradición cualitativa: Sartori y el estiramiento
+  conceptual, Goertz, Adcock & Collier
+- Ejemplos con LAPOP y PISA
+-->
+
+## Le pusiste número, pero ¿a qué?
+
+Medir mal es peor que no medir, porque produce cifras que parecen conocimiento.
+
+La mayoría de las discusiones sobre resultados en ciencias sociales son en realidad discusiones sobre medición mal planteadas. Antes de preguntarte si el efecto es significativo, pregúntate si tu variable captura el concepto que dice capturar. Casi nadie lo hace, y esa omisión invalida más investigaciones que cualquier error de estimación.

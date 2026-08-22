@@ -1,0 +1,23 @@
+# IA en la investigación {#sec-ia-investigacion}
+
+<!-- ESQUELETO — Ronda 14. Objetivo: 4.500 palabras. Estado del arte 2026.
+Contenido planificado:
+- Dónde los LLM ayudan de verdad: cribado de literatura, traducción,
+  reescritura, exploración de código, generación de contraargumentos
+- Dónde fallan de forma peligrosa: alucinación de citas, falsa fluidez,
+  sesgo hacia lo mayoritario en la literatura
+- Codificación cualitativa asistida por LLM: protocolos de validación,
+  acuerdo humano-máquina (conecta con @sec-codificacion)
+- Datos sintéticos: usos legítimos y el problema de validarlos
+- Sesgos del modelo trasladados al análisis
+- La línea entre asistencia declarable y fraude
+- Políticas editoriales de declaración de uso de IA
+- LLMs como sujeto de investigación, no solo como herramienta
+- Cómo verificar toda cita generada (regla: si no la abriste, no la cites)
+-->
+
+## La herramienta que inventa referencias con total seguridad
+
+Un modelo de lenguaje puede producirte quince citas perfectamente formateadas, con autores plausibles, revistas reales y años coherentes. Cuatro de ellas pueden no existir.
+
+No es un defecto que se vaya a corregir del todo: es una consecuencia de cómo funcionan estos sistemas. La pregunta práctica, en 2026, no es si vas a usar IA en tu investigación. Es qué usos son legítimos, cuáles hay que declarar y cuáles son directamente fraude.

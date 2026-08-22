@@ -1,0 +1,22 @@
+# El p-valor y sus descontentos {#sec-pvalor}
+
+<!-- ESQUELETO — Ronda 6. Objetivo: 5.000 palabras.
+Contenido planificado:
+- Qué mide un p-valor y qué NO mide (lista de las malinterpretaciones frecuentes)
+- El ritual del NHST y la crítica clásica de Meehl y de Cohen
+- Potencia estadística: por qué las ciencias sociales están crónicamente
+  sub-potenciadas, y qué implica para la credibilidad de los hallazgos
+- Tamaño de efecto y por qué debería ser el protagonista
+- Comparaciones múltiples, FDR, y la maldición del ganador
+- Declaración ASA 2016; Amrhein, Greenland & McShane 2019; el debate sobre α = 0.005
+- Pruebas de equivalencia: cómo afirmar que NO hay efecto
+- Conexión con @sec-replicacion
+-->
+
+## p < 0.05 no significa lo que crees
+
+Casi nadie puede definir correctamente un p-valor. Incluye a gente que publica con ellos hace veinte años.
+
+No es la probabilidad de que tu hipótesis sea verdadera. No es la probabilidad de que el resultado se replique. No mide la importancia del efecto. Es una afirmación condicional sobre datos hipotéticos bajo un supuesto que casi siempre sabes que es falso.
+
+Este capítulo no viene a prohibirte usarlo. Viene a que sepas qué estás usando.

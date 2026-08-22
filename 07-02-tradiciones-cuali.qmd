@@ -1,0 +1,21 @@
+# Tradiciones analíticas cualitativas {#sec-tradiciones-cuali}
+
+<!-- ESQUELETO — Ronda 8. Objetivo: 4.500 palabras.
+Contenido planificado:
+- Teoría fundamentada: las tres escuelas (Glaser; Strauss & Corbin; Charmaz)
+  y EN QUÉ SE CONTRADICEN. No presentarlas como una sola cosa.
+- Muestreo teórico y comparación constante
+- Análisis narrativo: estructura, trama, voz
+- Análisis del discurso: variantes crítica y foucaultiana
+- EVALUACIÓN HONESTA (D3): los problemas de falsabilidad del análisis
+  del discurso, sin descartarlo ni idealizarlo
+- Fenomenología interpretativa (IPA)
+- Análisis de contenido cuantitativo como puente hacia @sec-ml-texto
+- Cómo elegir: tabla comparativa por tipo de pregunta
+-->
+
+## No existe "el método cualitativo"
+
+Existe una familia de tradiciones que discrepan entre sí sobre cuestiones fundamentales: qué cuenta como dato, qué cuenta como hallazgo y si el investigador debe suspender sus supuestos o explicitarlos.
+
+Escribir "se utilizó un enfoque cualitativo" en la sección de metodología es tan informativo como escribir "se utilizaron números" en un estudio cuantitativo.

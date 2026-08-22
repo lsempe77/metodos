@@ -1,0 +1,21 @@
+# Machine learning y text-as-data {#sec-ml-texto}
+
+<!-- ESQUELETO — Ronda 13. Objetivo: 5.000 palabras.
+Contenido planificado:
+- Predicción vs. explicación (Breiman 2001, Shmueli 2010): la distinción
+  que resuelve el 80% de la confusión
+- Sobreajuste, validación cruzada, fuga de datos (data leakage)
+- Por qué un modelo con 0.95 de exactitud puede ser inútil
+- Text-as-data: bolsa de palabras, topic models, embeddings
+- LLMs como instrumento de codificación y CÓMO VALIDARLOS
+  (conecta con @sec-codificacion y @sec-ia-investigacion)
+- Bosques causales y efectos heterogéneos
+- CRÍTICA: cuándo ML es la herramienta correcta y cuándo es cargo cult
+- Referencias: Grimmer, Roberts & Stewart 2022; Athey & Imbens; Molina & Garip
+-->
+
+## Predecir no es explicar
+
+Un modelo puede anticipar con notable precisión qué estudiantes van a desertar sin decirte absolutamente nada sobre por qué desertan ni sobre qué hacer para evitarlo.
+
+Esa distinción, que Breiman planteó en 2001 y que buena parte de las ciencias sociales todavía no digiere, es la que separa el uso sensato del aprendizaje automático de su uso decorativo.

@@ -1,0 +1,19 @@
+# Selección de casos {#sec-seleccion-casos}
+
+<!-- ESQUELETO — Ronda 12. Objetivo: 4.500 palabras.
+Contenido planificado:
+- Seawright & Gerring: las siete estrategias y para qué sirve cada una
+- Casos típicos, desviados, extremos, influyentes, cruciales, diversos
+- Sistemas más similares y más diferentes
+- Seleccionar sobre la variable dependiente: cuándo es error fatal
+  y cuándo es perfectamente legítimo (la respuesta matizada, no el eslogan)
+- Selección de casos guiada por regresión (conecta con @sec-mixtos)
+- ¿Cuántos casos? Rendimientos decrecientes
+- Transparencia sobre el criterio de selección
+-->
+
+## Elegir mal el caso invalida todo lo que venga después
+
+Puedes hacer trabajo de campo impecable durante dos años sobre un caso que no permite responder tu pregunta. El rigor posterior no repara un error de selección.
+
+Y no, "elegí este caso porque tenía contactos ahí" no es un criterio metodológico. Puede ser la razón real —muchas veces lo es— pero entonces hay que decirlo y asumir qué implica para lo que puedes concluir.

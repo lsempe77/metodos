@@ -1,0 +1,22 @@
+# La crisis de replicación {#sec-replicacion}
+
+<!-- ESQUELETO — Ronda 10. Objetivo: 5.000 palabras.
+Contenido planificado:
+- Open Science Collaboration 2015, Many Labs, tasas de replicación por subdisciplina
+- Grados de libertad del investigador (Simmons, Nelson & Simonsohn 2011)
+- El jardín de senderos que se bifurcan (Gelman & Loken 2013)
+- HARKing y sesgo de publicación
+- Marco formal: Ioannidis 2005, por qué la mayoría de los hallazgos publicados son falsos
+- Casos: Stapel, Ariely, Gino, power posing, ego depletion, priming social
+- CONTRACRÍTICA OBLIGATORIA (D2): ¿es la replicación exacta el estándar correcto
+  en un campo donde el contexto es constitutivo? Argumentos de Stroebe & Strack
+- Qué cambió realmente desde 2015 y qué no
+-->
+
+## El experimento que no sobrevivió a nadie más
+
+En 2015, 270 investigadores intentaron replicar 100 estudios publicados en las mejores revistas de psicología. Menos de la mitad funcionó.
+
+No fue un escándalo de fraude. Casi todos esos estudios se hicieron de buena fe, siguiendo las reglas que a todos nos enseñaron. Ese es exactamente el problema: **las reglas estaban mal.**
+
+Este capítulo va temprano en el libro a propósito. Todo lo que viene después —la pregunta, el diseño, la inferencia, el análisis— cambia de sentido cuando entiendes que un campo entero construyó su literatura sobre procedimientos que no producían conocimiento confiable.

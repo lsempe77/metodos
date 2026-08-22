@@ -1,0 +1,35 @@
+# Métodos grupales y participativos {#sec-grupales}
+
+<!-- PENDIENTE Ronda 9: expandir a 4.000 palabras. Agregar: investigación-acción participativa y la tradición latinoamericana (Fals Borda), cartografía social, talleres, rigor en contextos participativos, análisis de datos de grupo focal. -->
+
+## La interacción es el dato
+
+Un grupo focal reúne a 6-10 personas para discutir un tema guiado por un moderador. **No es una entrevista grupal**, donde preguntas lo mismo a cada uno por turnos. Es una conversación donde lo que interesa es la interacción entre los participantes: cómo negocian significados, cómo se desafían o se refuerzan mutuamente.
+
+Si tu análisis de un grupo focal consiste en contar cuántos dijeron cada cosa, no necesitabas un grupo focal. Necesitabas una encuesta.
+
+## Cuándo usarlos
+
+- Para explorar percepciones, actitudes y experiencias compartidas.
+- Para entender dinámicas grupales y normas sociales.
+- Para generar hipótesis o refinar instrumentos.
+- Cuando la interacción genera datos que la entrevista individual no generaría.
+
+## Cuándo NO usarlos
+
+- Para temas muy sensibles o íntimos. La gente no habla de sus traumas frente a extraños.
+- Cuando hay relaciones de poder dentro del grupo. Jefe y subordinados juntos equivale al silencio del subordinado.
+- Cuando necesitas experiencias individuales detalladas. Para eso están las entrevistas (ver @sec-entrevistas).
+
+## El moderador hace la diferencia
+
+Un buen moderador no domina la conversación: la facilita. Asegura que todos hablen, no solo el más extrovertido. Maneja las dinámicas de poder. Profundiza en los temas emergentes.
+
+Un mal moderador convierte el grupo focal en una entrevista serial —pregunta, respuesta, pregunta, respuesta— y pierde toda la riqueza de la interacción.
+
+::: {.callout-tip}
+## Ejercicio
+
+1. Si planeas un grupo focal, escribe la lista de participantes y detecta las relaciones de poder entre ellos. ¿Alguien va a callarse por la presencia de otro?
+2. Diseña tres preguntas generadoras de discusión, no de respuesta individual. Prueba: ¿podrían contestarse por escrito y en soledad? Si sí, reescríbelas.
+:::

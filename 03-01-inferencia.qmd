@@ -1,0 +1,19 @@
+# Probabilidad e inferencia {#sec-inferencia}
+
+<!-- ESQUELETO — Ronda 6. Objetivo: 5.000 palabras.
+Contenido planificado:
+- Qué autoriza a hablar de una población desde una muestra
+- Distribución muestral y teorema central del límite (con simulación en R)
+- Error estándar: qué es y qué no es
+- Intervalos de confianza y qué significan realmente (la interpretación
+  frecuentista correcta, y por qué casi todos la enuncian mal)
+- Bootstrap como intuición y como herramienta
+- Inferencia bajo muestreo no aleatorio: el problema que casi nadie declara
+- Conexión con @sec-muestreo y @sec-pvalor
+-->
+
+## De 400 personas a 30 millones
+
+Que puedas decir algo sobre un país entero después de hablar con 400 personas no es sentido común: es un resultado matemático, y depende de condiciones muy específicas.
+
+Cuando esas condiciones no se cumplen —y en la práctica casi nunca se cumplen del todo— el número que reportas sigue apareciendo con sus decimales impecables. Ahí empieza el problema.

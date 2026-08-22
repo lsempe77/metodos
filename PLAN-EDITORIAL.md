@@ -368,4 +368,14 @@ Mandato: los ejemplos priorizan América Latina. Reutilizar estas fuentes de for
 |---|---|
 | 1–4 | Completadas (expansión de los 20 capítulos originales, 52.500 palabras) |
 | Fix cross-references `sec-` | Completado |
-| 5–16 | Pendientes |
+| **5 — Refactor estructural** | **Completado.** Repo migrado fuera de sincronización a `C:\Users\LucasSempe\repos\libro_metodologia`. 21 archivos renombrados con `git mv` al esquema `PP-NN-slug`. `12-recoleccion` dividido en 5 capítulos; `15-metodos-comparados` dividido en 3. 23 esqueletos creados. `_quarto.yml` reordenado a 8 partes y 49 capítulos. Subtítulo actualizado. Verificado: 49 etiquetas únicas, 28 referencias cruzadas, 0 huérfanas. |
+| 6–16 | Pendientes |
+
+### Notas de la Ronda 5
+
+- El repositorio **ya no vive en Google Drive**. La copia antigua quedó intacta en `g:\Other computers\...\libro_metodologia` y puede borrarse cuando se confirme.
+- Causa raíz del incidente de sincronización: 146 archivos `desktop.ini` inyectados dentro de `.git` (5 en `refs/`, 133 en `objects/`), que abortaban `git fetch` y produjeron un falso "branch behind". El clon nuevo nace limpio.
+- Contenido migrado y su destino: triangulación y análisis anidado → `04-03-mixtos`; grupos focales → `05-04-grupales`; observación → `05-05-etnografia`; datos secundarios → `05-06-fuentes-secundarias`.
+- **Deuda pendiente:** la sección "El consentimiento informado en la práctica" se eliminó de recolección y debe reubicarse en `01-06-etica.qmd` durante la Ronda 10.
+- Los esqueletos llevan un comentario HTML `<!-- ESQUELETO — Ronda N -->` con el contenido planificado. No se renderiza.
+

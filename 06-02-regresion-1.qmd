@@ -1,0 +1,23 @@
+# Regresión I: OLS y sus violaciones {#sec-regresion-1}
+
+<!-- ESQUELETO — Ronda 7. Objetivo: 5.500 palabras.
+DOCTRINA D1: organizar por lo que sale mal, no por la derivación del estimador.
+Contenido planificado:
+- Qué estima realmente una regresión (y qué no)
+- Los supuestos uno por uno, cada uno con: qué pasa si falla, cómo detectarlo,
+  qué hacer al respecto
+- Heterocedasticidad y errores estándar robustos
+- Clustering: por qué tu error estándar está mal si ignoras el conglomerado,
+  con un ejemplo donde la conclusión se invierte
+- Multicolinealidad: por qué casi todos se preocupan por la razón equivocada
+- Forma funcional y no linealidad
+- Interacciones: interpretación correcta de términos multiplicativos,
+  el error de leer el efecto principal como "el efecto"
+- Conecta con @sec-dags para la elección de controles
+-->
+
+## El modelo corrió. Eso no significa nada.
+
+R nunca te va a decir "esta regresión no tiene sentido". Va a devolver coeficientes, errores estándar y asteriscos con la misma serenidad tanto si el modelo es correcto como si es un disparate.
+
+La capacidad de estimar es gratis. La capacidad de saber cuándo la estimación significa algo es lo que distingue a un investigador de alguien que sabe apretar botones.

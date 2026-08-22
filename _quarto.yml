@@ -4,7 +4,7 @@ project:
 
 book:
   title: "(Otro) Manual de metodología de la investigación en ciencias sociales"
-  subtitle: "Algo políticamente incorrecto y con un énfasis en lo cuantitativo"
+  subtitle: "Algo políticamente incorrecto, técnicamente intransigente y sin lealtades de tribu"
   author: "Lucas Sempé"
   date: "2025-12-25"
   date-format: "YYYY-MM-DD"
@@ -12,35 +12,72 @@ book:
   repo-actions: [edit]
   chapters:
     - index.qmd
-    - part: "Parte I — Antes de investigar"
+    - part: "Parte I — Fundamentos"
       chapters:
-        - 01-intro.qmd
-        - 02-para-que.qmd
-        - 03-paradigmas.qmd
-        - 04-etica.qmd
+        - 01-01-intro.qmd
+        - 01-02-para-que.qmd
+        - 01-03-paradigmas.qmd
+        - 01-04-replicacion.qmd
+        - 01-05-ideologia.qmd
+        - 01-06-etica.qmd
     - part: "Parte II — El diseño"
       chapters:
-        - 05-pregunta.qmd
-        - 06-revision-literatura.qmd
-        - 07-marco-teorico.qmd
-        - 08-hipotesis.qmd
-    - part: "Parte III — El método"
+        - 02-01-pregunta.qmd
+        - 02-02-revision-lit.qmd
+        - 02-03-sintesis.qmd
+        - 02-04-marco-teorico.qmd
+        - 02-05-hipotesis.qmd
+        - 02-06-medicion.qmd
+    - part: "Parte III — Inferencia y causalidad"
       chapters:
-        - 09-enfoques.qmd
-        - 10-disenos.qmd
-        - 11-muestreo.qmd
-        - 12-recoleccion.qmd
-        - 13-analisis.qmd
-        - 14-evaluacion-impacto.qmd
-        - 15-metodos-comparados.qmd
-        - 16-visualizacion.qmd
-    - part: "Parte IV — El producto"
+        - 03-01-inferencia.qmd
+        - 03-02-pvalor.qmd
+        - 03-03-dags.qmd
+        - 03-04-bayesiano.qmd
+        - 03-05-causalidad-smalln.qmd
+    - part: "Parte IV — Estrategias de diseño"
       chapters:
-        - 17-escribir.qmd
-        - 18-resultados.qmd
-        - 19-errores.qmd
-        - 20-despues.qmd
-    - 21-references.qmd
+        - 04-01-enfoques.qmd
+        - 04-02-disenos.qmd
+        - 04-03-mixtos.qmd
+        - 04-04-seleccion-casos.qmd
+        - 04-05-muestreo.qmd
+    - part: "Parte V — Producción de datos"
+      chapters:
+        - 05-01-encuestas.qmd
+        - 05-02-experimentos-encuesta.qmd
+        - 05-03-entrevistas.qmd
+        - 05-04-grupales.qmd
+        - 05-05-etnografia.qmd
+        - 05-06-fuentes-secundarias.qmd
+        - 05-07-datos-imperfectos.qmd
+    - part: "Parte VI — Análisis cuantitativo"
+      chapters:
+        - 06-01-descriptivo.qmd
+        - 06-02-regresion-1.qmd
+        - 06-03-regresion-2.qmd
+        - 06-04-jerarquicos.qmd
+        - 06-05-medicion-latente.qmd
+        - 06-06-evaluacion-impacto.qmd
+        - 06-07-ml-texto.qmd
+    - part: "Parte VII — Análisis cualitativo y comparado"
+      chapters:
+        - 07-01-codificacion.qmd
+        - 07-02-tradiciones-cuali.qmd
+        - 07-03-qca.qmd
+        - 07-04-process-tracing.qmd
+        - 07-05-estudios-caso.qmd
+        - 07-06-rigor-cuali.qmd
+    - part: "Parte VIII — Comunicación y oficio"
+      chapters:
+        - 08-01-visualizacion.qmd
+        - 08-02-escribir.qmd
+        - 08-03-resultados.qmd
+        - 08-04-reproducibilidad.qmd
+        - 08-05-ia-investigacion.qmd
+        - 08-06-errores.qmd
+        - 08-07-despues.qmd
+    - 99-references.qmd
 
 bibliography:
   - book.bib

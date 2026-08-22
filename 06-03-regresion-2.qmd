@@ -1,0 +1,20 @@
+# Regresión II: variables dependientes limitadas {#sec-regresion-2}
+
+<!-- ESQUELETO — Ronda 7. Objetivo: 5.000 palabras.
+Contenido planificado:
+- Por qué OLS falla con variables binarias, ordinales y de conteo
+- Logit y probit: diferencias reales y diferencias irrelevantes
+- Interpretación: efectos marginales, no odds ratios sueltos
+- El error de Mood 2010: por qué NO se pueden comparar coeficientes logit
+  entre modelos o entre grupos
+- Multinomial y el supuesto IIA
+- Ordinal y el supuesto de razones proporcionales (y cómo testearlo)
+- Conteos: Poisson, sobredispersión, binomial negativa, exceso de ceros
+- Ejemplos con encuestas de hogares latinoamericanas
+-->
+
+## Tu variable dependiente es un sí o un no
+
+Y sin embargo la modelaste con una técnica que asume que puede valer 1,7 o −0,3.
+
+La regresión lineal sobre una variable binaria produce predicciones fuera del rango posible, errores heterocedásticos por construcción y efectos que no son constantes aunque el modelo los reporte como si lo fueran. Hay alternativas, y la mayoría del trabajo está en interpretarlas bien, no en estimarlas.

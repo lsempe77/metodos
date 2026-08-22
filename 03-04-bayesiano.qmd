@@ -1,0 +1,20 @@
+# El enfoque bayesiano {#sec-bayesiano}
+
+<!-- ESQUELETO — Ronda 6. Objetivo: 4.500 palabras.
+Contenido planificado:
+- Prior, verosimilitud, posterior: la lógica sin el álgebra
+- Por qué un intervalo de credibilidad dice lo que la gente cree erróneamente
+  que dice un intervalo de confianza (@sec-inferencia)
+- Elección de priors y la acusación de subjetividad: por qué es un falso debate
+- Factores de Bayes y comparación de modelos
+- Regularización y encogimiento: por qué el bayesiano protege contra el ruido
+- Cuándo resuelve un problema real y cuándo es solo cosmética
+- Conexión con process tracing bayesiano (@sec-process-tracing)
+- Referencias: McElreath, Gelman-Hill-Vehtari
+-->
+
+## Ya eres bayesiano, solo que informalmente
+
+Cuando lees un estudio que afirma que un programa de tutorías triplicó el rendimiento escolar, no aceptas el resultado sin más: lo pesás contra todo lo que sabías antes. Eso es actualizar una creencia previa con evidencia nueva.
+
+El enfoque bayesiano hace explícito y verificable ese razonamiento que ya haces a escondidas. La objeción habitual —"pero el prior es subjetivo"— ignora que la alternativa frecuentista también toma decisiones subjetivas, solo que sin declararlas.

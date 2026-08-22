@@ -1,0 +1,21 @@
+# Causalidad en N pequeño {#sec-causalidad-smalln}
+
+<!-- ESQUELETO — Ronda 6. Objetivo: 4.500 palabras.
+Este capítulo es EL PUENTE entre las dos culturas. Doctrina D3.
+Contenido planificado:
+- Causalidad probabilística vs. determinista: dos preguntas distintas, no una
+  mejor y una peor
+- Necesidad y suficiencia; condiciones INUS
+- Goertz & Mahoney, A Tale of Two Cultures: qué se pierde en cada tradición
+- Equifinalidad y causalidad coyuntural
+- Qué cuenta como mecanismo causal y qué es solo una historia plausible
+- Coyuntura crítica y dependencia de trayectoria (base para @sec-estudios-caso)
+- Asimetría causal: por qué explicar Y no es lo mismo que explicar no-Y
+- Fundamenta @sec-qca, @sec-process-tracing y @sec-estudios-caso
+-->
+
+## Dos preguntas que no son la misma
+
+"¿Cuánto aumenta Y cuando aumenta X, en promedio?" y "¿qué tuvo que pasar para que ocurriera Y en este caso?" no son versiones más o menos rigurosas de la misma pregunta. Son preguntas distintas, y responden a nociones de causalidad distintas.
+
+Buena parte de las peleas metodológicas de los últimos treinta años consisten en gente contestando una pregunta y criticando a quienes contestan la otra por no haber contestado la suya.

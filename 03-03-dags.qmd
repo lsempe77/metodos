@@ -1,0 +1,19 @@
+# Pensar causalmente: DAGs {#sec-dags}
+
+<!-- ESQUELETO — Ronda 6. Objetivo: 5.000 palabras.
+Contenido planificado:
+- Por qué "controlar por" no es una estrategia, es una decisión que hay que justificar
+- Grafos acíclicos dirigidos: notación y lectura
+- Confusor, mediador, collider: los tres papeles y por qué confundirlos arruina todo
+- Criterio de puerta trasera
+- Buenos y malos controles (Cinelli, Forney & Pearl): el catálogo completo
+- Sesgo de colisión y sesgo de selección, con ejemplos latinoamericanos
+- Sensibilidad a variables omitidas: Oster 2019, E-values
+- ESTE CAPÍTULO DEBE PRECEDER a @sec-impacto conceptualmente
+-->
+
+## Controlar por todo es la mejor forma de arruinar un análisis
+
+Existe la superstición de que agregar variables de control mejora un modelo. Que si el coeficiente "sobrevive" a más controles, es más creíble.
+
+Es falso. Hay variables que, al incluirlas, **crean** el sesgo que no existía. Y no vas a detectarlo mirando el $R^2$, ni el error estándar, ni ningún diagnóstico de tu software: solo vas a detectarlo pensando en la estructura causal antes de estimar nada.

@@ -1,0 +1,25 @@
+# Sesgo, ideología y tribalismo {#sec-ideologia}
+
+<!-- ESQUELETO — Ronda 10. Objetivo: 4.500 palabras.
+DOCTRINA D2 APLICADA ESTRICTAMENTE: esto se argumenta como problema de VALIDEZ,
+no como agravio político. Escepticismo simétrico o el capítulo no se publica.
+
+Contenido planificado:
+- Duarte et al. 2015 sobre diversidad de puntos de vista Y sus réplicas críticas
+- Evidencia empírica sobre sesgo en revisión por pares (en ambas direcciones)
+- Concept creep (Haslam 2016)
+- Teorías infalsables y la estructura motte-and-bailey
+- Investigación activista: cuándo el compromiso normativo contamina la inferencia
+- EL MISMO BISTURÍ sobre la investigación "anti-woke": igual de expuesta
+  al razonamiento motivado, con ejemplos concretos
+- Causa estructural: Goodhart, Campbell, publish or perish
+- Qué hacer en la práctica: adversarial collaboration, preregistro, equipos diversos
+-->
+
+## El problema no es que tengas ideología
+
+Todos la tenemos. El problema es cuando tu ideología decide, en tu lugar, qué evidencia te parece convincente.
+
+Este capítulo no trata sobre política. Trata sobre **validez**. Cuando un campo comparte mayoritariamente un conjunto de supuestos, ciertas hipótesis nunca se formulan, ciertos resultados se revisan con lupa y otros pasan sin fricción. Eso no es una queja partidaria: es un mecanismo identificable que degrada la calidad de la inferencia.
+
+Y funciona en todas las direcciones. Un capítulo que solo señalara los sesgos de un bando sería exactamente el tipo de investigación motivada que este libro critica.

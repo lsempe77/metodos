@@ -1,0 +1,21 @@
+# Datos jerárquicos, panel y supervivencia {#sec-jerarquicos}
+
+<!-- ESQUELETO — Ronda 7. Objetivo: 5.000 palabras.
+Contenido planificado:
+- Estructura anidada: estudiantes en aulas en escuelas en países
+- Por qué ignorarla infla la significancia (falacia atomística y ecológica)
+- Modelos multinivel: intercepto aleatorio, pendiente aleatoria
+- Correlación intraclase: cuándo hace falta multinivel y cuándo no
+- ¿Cuántos grupos hacen falta? La respuesta honesta
+- Panel: efectos fijos vs. aleatorios, test de Hausman y sus límites
+- Qué se pierde con efectos fijos (todo lo que no varía en el tiempo)
+- Panel dinámico y sus trampas
+- Análisis de supervivencia e historia de eventos: censura, Kaplan-Meier, Cox
+- Ejemplos: PISA, ERCE-UNESCO, IPUMS-International
+-->
+
+## Tus observaciones no son independientes
+
+Cuarenta estudiantes de la misma aula no aportan cuarenta piezas de información independientes. Comparten profesor, barrio, infraestructura y compañeros.
+
+Si tu modelo asume independencia cuando no la hay, tus errores estándar son demasiado chicos, tus intervalos demasiado angostos y tu significancia estadística es, literalmente, ficción. Es uno de los errores más frecuentes y menos detectados en tesis de ciencias sociales.

@@ -1,0 +1,21 @@
+# Rigor y calidad en investigación cualitativa {#sec-rigor-cuali}
+
+<!-- ESQUELETO — Ronda 8. Objetivo: 4.000 palabras.
+Contenido planificado:
+- Lincoln & Guba: credibilidad, transferibilidad, dependibilidad, confirmabilidad
+- Los ocho criterios de Tracy 2010
+- Estrategias concretas: chequeo con participantes, auditoría, casos negativos,
+  permanencia prolongada, triangulación (@sec-mixtos)
+- Transparencia y datos cualitativos abiertos: el debate DA-RT
+  y sus objeciones legítimas (riesgo para informantes, contexto irreductible)
+- Reflexividad útil vs. reflexividad confesional
+- Por qué "la muestra es muy pequeña" casi nunca es la crítica correcta
+  a un estudio cualitativo, y cuál sí lo es
+- Checklist de evaluación
+-->
+
+## "Es cualitativo, no aplica el rigor"
+
+Sí aplica. Lo que no aplica son los criterios cuantitativos.
+
+Un estudio cualitativo mal hecho es tan malo como una regresión mal hecha, y este libro lo dice con la misma dureza en ambos casos. La diferencia está en cuáles son los estándares apropiados, no en si existen.

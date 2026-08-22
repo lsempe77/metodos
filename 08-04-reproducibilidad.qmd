@@ -1,0 +1,21 @@
+# Reproducibilidad y flujo de trabajo {#sec-reproducibilidad}
+
+<!-- ESQUELETO — Ronda 14. Objetivo: 4.500 palabras.
+Contenido planificado:
+- Reproducibilidad vs. replicabilidad: no son lo mismo
+- Estructura de proyecto: datos crudos intocables, scripts numerados, salidas derivadas
+- Control de versiones para investigadores (no para programadores)
+- Entornos y dependencias (renv)
+- Preregistro práctico: qué se registra, qué no, y qué hacer cuando te desviás
+- Registered reports: el formato que ataca el sesgo de publicación de raíz
+- Análisis multiverso y curvas de especificación (Steegen et al.; Simonsohn et al.)
+- Cuadernos computacionales y documentos dinámicos (Quarto)
+- Datos y código como productos citables
+- Conecta con @sec-replicacion
+-->
+
+## Si no puedes reproducir tu propio análisis, nadie más podrá
+
+Prueba: toma tu tesis y regenera la Tabla 3 desde los datos crudos. Sin abrir Excel a mano, sin recordar qué filtro aplicaste aquella tarde.
+
+La mayoría no puede. Y si tú no puedes reproducir tu propio trabajo seis meses después, la palabra "verificable" que aparece en tu introducción es decorativa.

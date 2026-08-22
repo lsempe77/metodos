@@ -1,0 +1,18 @@
+# Datos imperfectos {#sec-datos-imperfectos}
+
+<!-- ESQUELETO — Ronda 9. Objetivo: 4.500 palabras.
+Contenido planificado:
+- Datos faltantes: MCAR, MAR, MNAR y por qué la distinción decide tu estrategia
+- Por qué la eliminación por lista (listwise deletion) sesga, con simulación
+- Imputación múltiple: lógica, implementación, errores comunes
+- Atípicos: cuándo son error de registro y cuándo son el hallazgo
+- Error de medición y atenuación del coeficiente (conecta con @sec-medicion)
+- Datos truncados y censurados
+- Documentar decisiones de limpieza: el apéndice que nadie escribe
+-->
+
+## Tus datos están sucios y eso no es un problema técnico
+
+Todo conjunto de datos real tiene huecos, valores imposibles y respuestas que alguien inventó a las once de la noche para terminar el cuestionario.
+
+La pregunta no es si vas a tener datos imperfectos. Es qué vas a hacer con ellos, y sobre todo si vas a contarlo. Borrar en silencio las observaciones incómodas es una de las formas más extendidas —y menos discutidas— de deshonestidad metodológica.

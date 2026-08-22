@@ -1,0 +1,19 @@
+# Síntesis de evidencia: revisiones sistemáticas y meta-análisis {#sec-sintesis}
+
+<!-- ESQUELETO — Ronda 11. Objetivo: 4.500 palabras.
+Contenido planificado:
+- Protocolo de revisión sistemática y registro previo (PROSPERO)
+- PRISMA 2020 y el diagrama de flujo
+- Estrategia de búsqueda reproducible, cribado, extracción
+- Meta-análisis: tamaños de efecto, heterogeneidad (I²), efectos fijos vs. aleatorios
+- Sesgo de publicación: gráficos de embudo, p-curve, selection models
+- Síntesis cualitativa: meta-etnografía, síntesis temática
+- Revisiones rápidas y de alcance (scoping)
+- Herramientas de IA para cribado y sus riesgos (ver @sec-ia-investigacion)
+-->
+
+## Un estudio no es evidencia
+
+Un estudio es una observación con ruido. La evidencia aparece cuando muchos estudios apuntan en la misma dirección, y para saber si lo hacen hace falta un método, no una lectura selectiva.
+
+La diferencia entre una revisión narrativa (@sec-revision-literatura) y una síntesis sistemática es la misma que entre recordar y medir.

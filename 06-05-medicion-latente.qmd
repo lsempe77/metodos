@@ -1,0 +1,20 @@
+# Medición latente: factorial, SEM e IRT {#sec-medicion-latente}
+
+<!-- ESQUELETO — Ronda 7. Objetivo: 4.500 palabras.
+Contenido planificado:
+- Constructos no observables y modelos de medición (conecta con @sec-medicion)
+- Análisis factorial exploratorio: extracción, rotación, cuántos factores
+- Análisis factorial confirmatorio
+- Índices de ajuste y su uso ritual: por qué CFI > 0.95 no valida nada por sí solo
+- SEM: qué resuelve y qué no; los modelos estructurales como afirmaciones
+  causales encubiertas (conecta con @sec-dags)
+- Teoría de respuesta al ítem: ventajas sobre la teoría clásica de tests
+- Invarianza de medición aplicada: configural, métrica, escalar
+- Ejemplos: PISA, ERCE, escalas de LAPOP
+-->
+
+## Nadie ha visto jamás el capital social
+
+Ni la democracia, ni la satisfacción laboral, ni la calidad institucional. Medimos indicadores y asumimos que detrás hay algo que los produce.
+
+Ese salto —de lo observado a lo latente— es un modelo, con supuestos que se pueden testear y que casi nunca se testean. Cuando alguien compara el "nivel de confianza institucional" entre seis países sin haber verificado invarianza de medición, está comparando cosas que su propio instrumento dice que no son comparables.
