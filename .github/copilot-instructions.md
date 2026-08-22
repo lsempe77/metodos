@@ -80,12 +80,13 @@ Cuanti, cuali, small-n y mixto reciben tratamiento técnico equivalente. Eso **n
 **Se aplica también a los capítulos técnicos. Sin excepciones.**
 
 1. **Apertura provocadora.** Afirmación fuerte, pregunta incómoda o mito a destruir. **Nunca** empezar con "En este capítulo veremos…".
-2. **Desarrollo con ejemplos reales.** Cada concepto abstracto se aterriza con un ejemplo concreto, preferiblemente latinoamericano y reconocible.
+2. **Desarrollo con ejemplos concretos.** Cada concepto abstracto se aterriza con un caso identificable. Los ejemplos reales llevan fuente; los hipotéticos se anuncian como tales y no se presentan con cifras que parezcan observadas.
 3. **Errores señalados explícitamente.** Qué se hace mal y por qué. Formato ❌/✅ cuando ayude.
-4. **Al menos una tabla comparativa** cuando hay opciones, tipos o categorías.
-5. **Referencias cruzadas** a los capítulos que sostienen o extienden el argumento. El libro es un argumento continuo.
-6. **Callouts** distribuidos a lo largo del capítulo, no amontonados al final.
-7. **Ejercicio práctico final** en `.callout-tip`, accionable sobre la propia investigación del lector.
+4. **Dos tablas sustantivas como mínimo.** Deben comparar, sintetizar o servir como instrumento de decisión; una tabla de relleno no cuenta.
+5. **Dos figuras como mínimo.** Gráfico, mapa, diagrama causal, flujo o esquema que haga trabajo analítico. Las tablas no cuentan como figuras y una imagen decorativa tampoco.
+6. **Referencias cruzadas** a un mínimo de dos capítulos que sostengan o extiendan el argumento. El libro es un argumento continuo.
+7. **Cuatro callouts de desarrollo como mínimo**, distribuidos a lo largo del capítulo y usando al menos dos tipos entre `.callout-note`, `.callout-important` y `.callout-warning`.
+8. **Ejercicio práctico final** en `.callout-tip`, accionable sobre la propia investigación del lector.
 
 ---
 
@@ -168,6 +169,14 @@ Opciones de chunk con sintaxis `#|`:
 - Estilo visual: `theme_minimal()`, paleta consistente, sin 3D, sin ejes truncados salvo que el punto sea justamente demostrar el engaño.
 - Toda simulación lleva `set.seed()`.
 
+### Tablas y figuras
+
+- Toda tabla lleva etiqueta `{#tbl-slug}`, leyenda informativa y una referencia en el texto mediante `@tbl-slug`.
+- Toda figura lleva etiqueta `{#fig-slug}`, `fig-cap`, `fig-alt` y una referencia en el texto mediante `@fig-slug`.
+- Una figura generada con datos declara la fuente en la leyenda o en la frase que la introduce. Una simulación se identifica explícitamente como simulación. Una figura conceptual adaptada indica "Elaboración propia a partir de…" y cita la fuente.
+- Cada visual responde una pregunta que la prosa sola responde peor. No se crean gráficos para cumplir la cuota.
+- Los ejes muestran unidades, las leyendas identifican grupos y los colores conservan contraste suficiente. No hay ejes truncados salvo cuando el objetivo explícito sea mostrar por qué engañan.
+
 ### Matemática
 
 KaTeX. Inline con `$…$`, bloque con `$$…$$`. Solo cuando la fórmula clarifica más que el texto. Siempre acompañada de su lectura en prosa.
@@ -180,6 +189,12 @@ KaTeX. Inline con `$…$`, bloque con `$$…$$`. Solo cuando la fórmula clarifi
 - Cita parentética: `[@ragin2008]`
 - Solo año: `Ragin [-@ragin2008]`
 - **Nunca inventar una referencia.** Si no está en `book.bib`, se agrega la entrada completa en el mismo cambio.
+- Una referencia solo cuenta para el mínimo del capítulo si está citada en la prosa, su entrada bibliográfica está completa y su verificación figura en `verificacion-fuentes/ronda-NN.csv`.
+- No citar por asociación temática. La fuente debe sostener la afirmación concreta que se le atribuye.
+- Priorizar el trabajo original para conceptos, métodos y resultados; usar revisiones sistemáticas o manuales autorizados para síntesis. Una página divulgativa puede conducir a una fuente, pero no reemplazarla.
+- No usar como única verificación el título, un fragmento de buscador ni el resumen de otra persona. Para afirmaciones específicas, revisar el texto original y registrar página, sección, tabla o pasaje. Si el texto no está disponible, reducir la precisión de la afirmación o buscar otra fuente.
+- Toda cifra empírica, fecha controvertible, atribución histórica y afirmación sobre el estado actual de la evidencia lleva cita. El conocimiento básico estable no necesita una cita ornamental por oración.
+- En debates reales, incluir las posiciones rivales con sus mejores fuentes. La cantidad de citas no sustituye la contraevidencia.
 
 ---
 
@@ -238,17 +253,69 @@ Fuentes de datos a reutilizar de forma recurrente para dar continuidad al libro:
 | Técnico central | 5.000–5.500 palabras |
 | Evaluación de impacto | 6.000 palabras |
 
-El conteo incluye tablas, callouts y código. Ver `PLAN-EDITORIAL.md` §3 para el objetivo específico de cada capítulo.
+El conteo incluye tablas, callouts y código. Ver `PLAN-EDITORIAL.md` §3 para el objetivo específico de cada capítulo. La tolerancia aceptable es **±10%** respecto de ese objetivo: 5.000 palabras significa entre 4.500 y 5.500. Salirse de ese rango requiere corregir el capítulo, no justificar la desviación después.
 
 ---
 
-## 12. Flujo de trabajo
+## 12. Puerta editorial por capítulo
+
+Estas son **condiciones mínimas de aceptación**, no metas de relleno. Si una cuota obliga a introducir una fuente irrelevante, un ejemplo repetido o un gráfico ornamental, el capítulo todavía está mal diseñado y se reorganiza.
+
+| Tipo de capítulo | Fuentes académicas únicas verificadas | Ejemplos concretos | Ejemplos latinoamericanos | Figuras | Tablas | Callouts de desarrollo | Ejercicio final |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Introductorio (2.500–3.500) | 8 | 3 | 2 | 2 | 2 | 4 | 1 |
+| Estándar (4.000–4.500) | 12 | 5 | 3 | 2 | 2 | 4 | 1 |
+| Técnico central (5.000–5.500) | 16 | 7 | 4 | 2 | 2 | 4 | 1 |
+| Evaluación de impacto (6.000) | 20 | 7 | 4 | 2 | 2 | 4 | 1 |
+
+Reglas de cómputo:
+
+- **Fuentes:** se cuentan claves bibliográficas únicas de `book.bib`, no el número de paréntesis. Repetir una cita diez veces sigue siendo una fuente. Las citas de software de `packages.bib` se conservan, pero no inflan el mínimo de literatura.
+- **Ejemplos:** deben ser casos distintos que hagan avanzar una idea. Para que el control automático pueda contarlos, se marca cada uno inmediatamente antes con un comentario invisible: `<!-- ejemplo: latam-real | descripción breve -->`, `<!-- ejemplo: latam-hipotetico | descripción breve -->`, `<!-- ejemplo: canonico | descripción breve -->` o `<!-- ejemplo: general | descripción breve -->`.
+- **Mayoría latinoamericana:** `latam-real` y `latam-hipotetico` cuentan como latinoamericanos. Al menos la mitad de los ejemplos exigidos debe ser real; lo comprueba la revisión editorial manual.
+- **Figuras:** se cuentan etiquetas `fig-` únicas con leyenda, texto alternativo y referencia desde la prosa. Dos paneles de una misma figura cuentan como una figura.
+- **Tablas:** se cuentan etiquetas `tbl-` únicas con leyenda y referencia desde la prosa.
+- **Callouts:** el ejercicio `.callout-tip` no cuenta entre los cuatro callouts de desarrollo y debe ser el último callout del capítulo.
+- **Referencias cruzadas:** se exigen al menos dos claves `@sec-` únicas. Las referencias a figuras y tablas no cuentan.
+
+### Verificación de fuentes
+
+Cada ronda mantiene `verificacion-fuentes/ronda-NN.csv`, con una fila por fuente y capítulo. Las columnas obligatorias son:
+
+```text
+capitulo,clave,tipo_fuente,url_verificacion,fecha_verificacion,ubicacion_evidencia,afirmacion_respaldada,limites
+```
+
+1. **Metadatos:** comprobar autor, año, título, publicación y DOI/ISBN en la editorial, revista, repositorio institucional, agencia productora o Crossref.
+2. **Contenido:** comprobar en el original que la fuente respalda la afirmación. Registrar página, sección, tabla o figura en `ubicacion_evidencia`.
+3. **Alcance:** anotar en `limites` qué no permite concluir la fuente, especialmente si el diseño es observacional, la muestra es restringida o el resultado es discutido.
+4. **Trazabilidad:** usar URL DOI o URL institucional estable. Para datos cambiantes, registrar además la fecha de consulta.
+5. **Corrección:** si una fuente no se puede verificar, no se cuenta y no se cita como respaldo. Se reemplaza la fuente o se reescribe la afirmación.
+
+### Validación obligatoria
+
+Antes de declarar terminado un capítulo:
+
+```powershell
+python scripts/validar_capitulo.py ruta-al-capitulo.qmd --ronda NN
+quarto render ruta-al-capitulo.qmd --to html --output-dir .quarto-check
+```
+
+El validador comprueba lo cuantificable: extensión, fuentes únicas y registradas, claves bibliográficas, ejemplos marcados, proporción latinoamericana, figuras, tablas, callouts, ejercicio, referencias cruzadas y restos de esqueleto. La revisión manual comprueba lo que no se puede reducir honestamente a una expresión regular: pertinencia de las fuentes, fidelidad de las atribuciones, calidad de los ejemplos, valor analítico de cada visual, contraevidencia y cumplimiento de D1–D3.
+
+**Un fallo obliga a corregir y volver a ejecutar el control.** No se cierra el capítulo, no se actualiza el plan y no se hace commit mientras falle. Está prohibido rebajar umbrales, borrar marcadores válidos o modificar el validador para hacer pasar un capítulo incompleto.
+
+---
+
+## 13. Flujo de trabajo
 
 - Se trabaja por **rondas** definidas en `PLAN-EDITORIAL.md` §5.
 - Al cerrar cada ronda: commit con mensaje `Ronda N: <resumen>` y push a `origin main`.
 - Renombrar archivos siempre con `git mv` para preservar historia.
 - Toda entrada bibliográfica nueva se agrega en la misma ronda en que se cita.
 - Actualizar el estado en `PLAN-EDITORIAL.md` §10 al cerrar cada ronda.
+- Crear el registro `verificacion-fuentes/ronda-NN.csv` al iniciar una ronda y completarlo al incorporar cada cita; no reconstruirlo de memoria al final.
+- Validar cada capítulo por separado al terminarlo y renderizar el libro completo antes de cerrar la ronda.
 
 ### Configuración técnica
 

@@ -20,7 +20,12 @@ Thumbs.db
 
 # Quarto
 /.quarto/
+/.quarto-check/
 _freeze/
+
+# Python
+__pycache__/
+*.py[cod]
 
 # Archivos del proyecto viejo
 _build.sh

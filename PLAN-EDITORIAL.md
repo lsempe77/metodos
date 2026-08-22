@@ -273,7 +273,7 @@ Cuanti, cuali, small-n y mixto reciben tratamiento técnico equivalente. Eso **n
 | **12** | Parte IV: caps. 20 y 21 nuevos + expandir 18, 19, 22 | +14.000 |
 | **13** | Parte VI restante: expandir 30 y 35, escribir 36 | +12.000 |
 | **14** | Parte VIII: caps. 46 y 47 nuevos + expandir 43, 44, 45, 48, 49 | +18.000 |
-| **15** | Bibliografía completa (~250 entradas), verificación de toda cita contra `book.bib` | ±0 |
+| **15** | Auditoría bibliográfica global (~250 entradas): depuración de duplicados, metadatos y registros de verificación acumulados en cada ronda | ±0 |
 | **16** | Pasada de coherencia: referencias cruzadas, tono, ejercicios, index e intro finales | ±0 |
 
 Al cierre de cada ronda: commit con mensaje `Ronda N: <resumen>` y push.
@@ -357,7 +357,7 @@ Mandato: los ejemplos priorizan América Latina. Reutilizar estas fuentes de for
 | Los capítulos cualitativos quedan como relleno | Doctrina D3: mismo estándar de rigor y misma extensión |
 | Inconsistencia entre 49 capítulos escritos en 12 rondas | `.github/copilot-instructions.md` como fuente única de convenciones + ronda 16 de coherencia |
 | Referencias cruzadas rotas | Toda etiqueta de capítulo lleva prefijo `sec-`; verificación automatizada en ronda 16 |
-| Citas inexistentes | Ronda 15: verificar cada `@clave` contra `book.bib` |
+| Citas inexistentes o mal atribuidas | Cada ronda registra fuente, pasaje, afirmación y límites; la ronda 15 audita el conjunto |
 | Tiempo de render con 49 capítulos y código R | `freeze: auto` en `_quarto.yml` si el render se vuelve lento |
 
 ---
