@@ -1,16 +1,55 @@
 # Instrucciones para la producción de contenido del libro
 
-## Sobre el libro
-
-**Título:** (Otro) Manual de metodología de la investigación en ciencias sociales
-**Subtítulo:** Algo políticamente incorrecto y con un énfasis en lo cuantitativo
-**Autor:** Lucas Sempé
-**Formato:** Quarto Book (.qmd)
-**Idioma:** Español latinoamericano
+> Fuente única de convenciones. El plan de arquitectura y las rondas de ejecución viven en `PLAN-EDITORIAL.md`.
+> Ante cualquier duda de alcance, estructura o extensión: consultar ese archivo antes de escribir.
 
 ---
 
-## Tono y voz
+## 1. Sobre el libro
+
+**Título:** (Otro) Manual de metodología de la investigación en ciencias sociales
+**Autor:** Lucas Sempé
+**Formato:** Quarto Book (`.qmd`), salida a `docs/`
+**Idioma:** Español latinoamericano
+**Alcance:** Handbook de referencia. 49 capítulos en 8 partes, objetivo 200.000–220.000 palabras.
+**Cobertura:** Cuantitativo, cualitativo, small-n y mixto, con rigor técnico equivalente.
+
+No es un manual introductorio. Es una obra de consulta que se lee de forma no lineal. Cada capítulo debe funcionar de manera razonablemente autónoma, con referencias cruzadas explícitas a los capítulos que lo sostienen.
+
+---
+
+## 2. Doctrina editorial
+
+Tres principios innegociables. Si un texto los viola, se reescribe.
+
+### D1 — Los capítulos técnicos se organizan alrededor del error, no del cálculo
+
+No competimos con Wooldridge, Gelman ni McElreath en exposición formal. Cada capítulo técnico se estructura como **qué sale mal, por qué, y cómo detectarlo**. La matemática entra como soporte del argumento, nunca como columna vertebral.
+
+Nadie aprende regresión en un manual de metodología. Sí puede aprender a no arruinarla.
+
+- ✅ "Por qué tu error estándar está mal cuando ignoras el conglomerado"
+- ❌ "Derivación del estimador de varianza agrupada"
+
+### D2 — Escepticismo simétrico
+
+El libro critica la captura ideológica de la investigación **en cualquier dirección**.
+
+- Toda afirmación empírica se evalúa con el mismo estándar, venga de donde venga.
+- No se adopta jerga militante de ningún signo.
+- En temas políticamente cargados: se presenta la evidencia, sus límites **y** la contraevidencia.
+- El criterio para incluir una crítica es su solidez metodológica, no su conveniencia política.
+- Se evitan por igual el moralismo y el contrarianismo performativo.
+
+Un capítulo que solo golpea hacia un lado no es políticamente incorrecto: es propaganda, y destruye la autoridad técnica del resto del libro.
+
+### D3 — Pluralismo metodológico sin relativismo
+
+Cuanti, cuali, small-n y mixto reciben tratamiento técnico equivalente. Eso **no** significa que todo valga: cada tradición tiene sus propios estándares de rigor y el libro los aplica con la misma dureza. Un estudio de caso mal hecho es tan malo como una regresión mal hecha, y el libro lo dice en ambos casos.
+
+---
+
+## 3. Tono y voz
 
 ### Personalidad del autor
 - **Directo y sin rodeos.** No se anda con formalidades. Dice las cosas como son, incluso cuando incomodan.
@@ -36,66 +75,185 @@
 
 ---
 
-## Lógica de producción del texto
+## 4. Anatomía obligatoria de capítulo
 
-### Estructura de cada capítulo
+**Se aplica también a los capítulos técnicos. Sin excepciones.**
 
-1. **Apertura provocadora.** Empezar con una afirmación fuerte, una pregunta incómoda, o un mito a destruir. Nunca empezar con "En este capítulo veremos..."
-2. **Desarrollo con ejemplos reales.** Cada concepto abstracto debe aterrizarse con un ejemplo concreto, preferiblemente latinoamericano. Los ejemplos deben ser reconocibles, no de manual.
-3. **Errores señalados explícitamente.** En cada tema, mostrar qué se hace mal y por qué. Usar formato ❌/✅ cuando sea útil.
-4. **Conexión con otros capítulos.** El libro es un argumento continuo, no capítulos aislados. Hacer referencias cruzadas cuando corresponda.
-5. **Ejercicio práctico al final.** Cada capítulo termina con un ejercicio accionable que el lector puede hacer con su propia investigación. Usar callout `:::{.callout-tip}`.
-6. **Callouts de Quarto** para notas importantes, advertencias y reflexiones. Tipos: `.callout-tip` (ejercicios), `.callout-note` (para recordar), `.callout-important` (reflexiones), `.callout-warning` (advertencias/errores graves).
+1. **Apertura provocadora.** Afirmación fuerte, pregunta incómoda o mito a destruir. **Nunca** empezar con "En este capítulo veremos…".
+2. **Desarrollo con ejemplos reales.** Cada concepto abstracto se aterriza con un ejemplo concreto, preferiblemente latinoamericano y reconocible.
+3. **Errores señalados explícitamente.** Qué se hace mal y por qué. Formato ❌/✅ cuando ayude.
+4. **Al menos una tabla comparativa** cuando hay opciones, tipos o categorías.
+5. **Referencias cruzadas** a los capítulos que sostienen o extienden el argumento. El libro es un argumento continuo.
+6. **Callouts** distribuidos a lo largo del capítulo, no amontonados al final.
+7. **Ejercicio práctico final** en `.callout-tip`, accionable sobre la propia investigación del lector.
 
-### Principios de escritura
+---
 
-- **Una idea por párrafo.** Si cambias de idea, abre párrafo nuevo.
-- **Frases cortas.** Si una frase tiene más de 3 líneas, probablemente hay que cortarla.
-- **Listas y tablas para comparar.** Cuando hay opciones, tipos o categorías, usar tablas o listas en lugar de párrafos densos.
-- **Negrita para conceptos clave** la primera vez que aparecen.
-- **Cursiva para énfasis** retórico o para títulos de libros.
-- **No abusar de las citas textuales.** Parafrasear es mejor. Reservar las citas textuales para frases que pierden fuerza al parafrasearlas.
-- **Citas bibliográficas con @clave** (formato Quarto/Pandoc), referenciadas en `book.bib`.
+## 5. Principios de escritura
 
-### Qué NO hacer
+- **Una idea por párrafo.** Si cambias de idea, abres párrafo.
+- **Frases cortas.** Más de tres líneas, probablemente hay que cortar.
+- **Listas y tablas para comparar**, en lugar de párrafos densos.
+- **Negrita** para conceptos clave la primera vez que aparecen.
+- *Cursiva* para énfasis retórico, títulos de obras y términos en otro idioma.
+- **No abusar de citas textuales.** Parafrasear es mejor. Reservar la cita textual para frases que pierden fuerza al parafrasearse.
+- Explicar cada término de jerga la primera vez que aparece, **aunque ya se haya explicado en otro capítulo** (el libro se lee salteado). Si la explicación completa está en otro lado, dar la versión corta y referenciar.
 
-- No escribir como manual académico tradicional (seco, formal, distante).
-- No simplificar hasta el punto de ser impreciso. El lector merece rigor.
-- No asumir que el lector sabe jerga metodológica. Explicar cada término la primera vez.
-- No ser condescendiente. Informal no es lo mismo que infantil.
-- No usar ejemplos exclusivamente del mundo anglosajón. Priorizar América Latina y el mundo hispanohablante.
-- No repetir lo que ya dicen todos los manuales de la misma forma. Si la explicación convencional funciona, buscar un ángulo fresco para presentarla.
-- No incluir bloques de código R salvo que el capítulo lo requiera explícitamente para demostrar algo (visualización, análisis).
+## 6. Hilo argumental
 
-### Hilo argumental del libro
+Todo el contenido vuelve a este meta-argumento:
 
-El libro tiene un meta-argumento que atraviesa todos los capítulos:
+> **La investigación en ciencias sociales requiere honestidad intelectual: con tus datos, con tus sesgos, con tus limitaciones y con tu lector.**
 
-> **La investigación en ciencias sociales requiere honestidad intelectual: con tus datos, con tus sesgos, con tus limitaciones, y con tu lector.**
-
-Todo el contenido debe volver a esta idea de alguna forma:
 - Los paradigmas exigen honestidad sobre tus supuestos.
 - La pregunta exige honestidad sobre lo que realmente no sabes.
+- La medición exige honestidad sobre qué estás capturando de verdad.
 - El método exige honestidad sobre lo que puedes y no puedes hacer.
-- Los resultados exigen honestidad sobre lo que encontraste (no lo que querías encontrar).
+- La inferencia exige honestidad sobre la incertidumbre.
+- Los resultados exigen honestidad sobre lo que encontraste, no sobre lo que querías encontrar.
 - La escritura exige honestidad sobre lo que sabes y lo que no.
 
-### Contexto del lector objetivo
+---
+
+## 7. Convenciones técnicas Quarto
+
+### Etiquetas de capítulo y referencias cruzadas
+
+**Regla crítica.** Toda etiqueta de encabezado de capítulo lleva prefijo `sec-`. Sin él, `@sec-x` no renderiza y aparece como texto plano.
+
+```markdown
+# Título del capítulo {#sec-slug}
+```
+
+Referencia cruzada: `@sec-slug` · Figuras: `{#fig-slug}` / `@fig-slug` · Tablas: `{#tbl-slug}` / `@tbl-slug`
+
+Nunca escribir `@slug` sin prefijo para referirse a una sección.
+
+### Callouts
+
+Sintaxis exacta, con espacio después de `:::` y título en `##`:
+
+```markdown
+::: {.callout-note}
+## Para recordar
+
+Texto.
+:::
+```
+
+| Tipo | Uso |
+|---|---|
+| `.callout-tip` | Ejercicios prácticos de cierre |
+| `.callout-note` | Notas y matices ("Para recordar") |
+| `.callout-important` | Reflexiones y puntos centrales |
+| `.callout-warning` | Advertencias y errores graves |
+
+### Bloques de código R
+
+Solo cuando el capítulo lo requiera para demostrar algo: visualización, simulación, ilustración de un sesgo. **No** para enseñar a usar paquetes.
+
+Opciones de chunk con sintaxis `#|`:
+
+```
+#| label: fig-slug-descriptivo
+#| fig-cap: "Descripción completa de lo que muestra la figura."
+#| echo: false
+#| message: false
+#| fig-width: 10
+#| fig-height: 4
+```
+
+- `echo: false` por defecto. El código se muestra solo si el punto pedagógico *es* el código.
+- Paquetes ya en uso: `tidyverse`, `patchwork`, `sf`, `rnaturalearth`, `ggforce`.
+- Estilo visual: `theme_minimal()`, paleta consistente, sin 3D, sin ejes truncados salvo que el punto sea justamente demostrar el engaño.
+- Toda simulación lleva `set.seed()`.
+
+### Matemática
+
+KaTeX. Inline con `$…$`, bloque con `$$…$$`. Solo cuando la fórmula clarifica más que el texto. Siempre acompañada de su lectura en prosa.
+
+### Bibliografía
+
+- Archivos: `book.bib` y `packages.bib`. Estilo `apa.csl`.
+- Clave: apellido en minúsculas + año → `kuhn1996`. Coautoría concatenada → `gubalincoln1994`.
+- Cita narrativa: `@ragin2008 sostiene que…`
+- Cita parentética: `[@ragin2008]`
+- Solo año: `Ragin [-@ragin2008]`
+- **Nunca inventar una referencia.** Si no está en `book.bib`, se agrega la entrada completa en el mismo cambio.
+
+---
+
+## 8. Ejemplos: mandato latinoamericano
+
+Priorizar América Latina y el mundo hispanohablante. Los ejemplos anglosajones se usan solo cuando son canónicos e insustituibles (Tuskegee, Milgram, PISA).
+
+Fuentes de datos a reutilizar de forma recurrente para dar continuidad al libro:
+
+| Fuente | Uso típico |
+|---|---|
+| LAPOP / Barómetro de las Américas | Actitudes políticas, comparación entre países, invarianza de medición |
+| Latinobarómetro | Series de opinión pública |
+| CEPALSTAT | Indicadores socioeconómicos agregados |
+| ENAHO (PE), CASEN (CL), ENIGH (MX), EPH (AR), PNAD (BR) | Encuestas de hogares, diseño complejo, ponderadores |
+| IPUMS-International | Censos armonizados, análisis multinivel |
+| PISA / ERCE-UNESCO | Medición educativa, IRT |
+| PROGRESA/Oportunidades, Juntos, Bolsa Família | Evaluación de impacto |
+
+---
+
+## 9. Qué NO hacer
+
+- No escribir como manual académico tradicional: seco, formal, distante.
+- No simplificar hasta ser impreciso. El lector merece rigor.
+- No ser condescendiente. Informal no es infantil.
+- No repetir la explicación convencional de siempre. Si funciona, buscarle un ángulo fresco.
+- No usar ejemplos exclusivamente anglosajones.
+- No incluir código R decorativo.
+- No convertir un capítulo técnico en un tutorial de software.
+- No presentar un método sin sus limitaciones.
+- No presentar una crítica ideológica sin su contraevidencia (D2).
+- No tratar los capítulos cualitativos como relleno (D3).
+- No inventar citas, datos ni resultados de estudios.
+- No abrir capítulos con "En este capítulo…".
+- No amontonar todos los callouts al final.
+
+---
+
+## 10. Lector objetivo
 
 - Estudiantes de pregrado y posgrado en ciencias sociales en América Latina.
 - Personas que encuentran aburrida la metodología (y tienen razón, tal como se suele enseñar).
 - Investigadores junior que quieren mejorar su práctica.
+- Investigadores formados que usan el libro como obra de consulta sobre un método específico.
 - Gente curiosa que quiere entender cómo funciona la producción de conocimiento.
 
 ---
 
-## Configuración técnica
+## 11. Metas de extensión
 
-- **Formato:** Quarto Book (`.qmd`)
+| Tipo de capítulo | Objetivo |
+|---|---|
+| Introductorio | 2.500–3.500 palabras |
+| Estándar | 4.000–4.500 palabras |
+| Técnico central | 5.000–5.500 palabras |
+| Evaluación de impacto | 6.000 palabras |
+
+El conteo incluye tablas, callouts y código. Ver `PLAN-EDITORIAL.md` §3 para el objetivo específico de cada capítulo.
+
+---
+
+## 12. Flujo de trabajo
+
+- Se trabaja por **rondas** definidas en `PLAN-EDITORIAL.md` §5.
+- Al cerrar cada ronda: commit con mensaje `Ronda N: <resumen>` y push a `origin main`.
+- Renombrar archivos siempre con `git mv` para preservar historia.
+- Toda entrada bibliográfica nueva se agrega en la misma ronda en que se cita.
+- Actualizar el estado en `PLAN-EDITORIAL.md` §10 al cerrar cada ronda.
+
+### Configuración técnica
+
 - **Configuración central:** `_quarto.yml`
-- **Bibliografía:** `book.bib` (formato BibTeX), citar con `@clave`
-- **Estilo de cita:** APA (usar archivo CSL si es necesario)
-- **Idioma del proyecto:** `lang: es` en `_quarto.yml`
-- **Output:** HTML (principal), PDF y EPUB (secundarios)
-- **CSS personalizado:** `style.css`
-- **LaTeX header:** `preamble.tex` (para PDF)
+- **Bibliografía:** `book.bib`, `packages.bib` (BibTeX) · **Estilo:** `apa.csl`
+- **Idioma:** `lang: es`
+- **Output:** HTML (principal), PDF y EPUB (secundarios) → `docs/`
+- **CSS:** `style.css` · **LaTeX header:** `preamble.tex`
