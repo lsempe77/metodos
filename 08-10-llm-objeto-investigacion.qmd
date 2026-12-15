@@ -1,0 +1,26 @@
+# Estudiar LLMs: experimentos, simulación y consecuencias sociales {#sec-llm-objeto}
+
+<!-- ESQUELETO — Ronda 15. Objetivo: 4.500 palabras. Estado del arte 2026.
+Contenido planificado:
+- Estudiar el modelo, usarlo como instrumento y simular personas son diseños distintos
+- Un LLM no es una muestra de seres humanos ni una población estable
+- Encuestas a personajes sintéticos y el espejismo de la representatividad
+- Simulación de agentes: reglas, memoria, interacción y validación externa
+- Entrenamiento, alineamiento y prompt como causas de la respuesta observada
+- Antropomorfismo y categorías humanas aplicadas sin justificación
+- Experimentos sobre modelos: unidad, repetición, independencia y versión
+- Contaminación por datos públicos y circularidad al "predecir" textos ya vistos
+- Validez ecológica: comportamiento del modelo en laboratorio y en sistemas reales
+- Comparar proveedores, idiomas y fechas sin fingir una especie universal llamada LLM
+- Archivo de respuestas, parámetros y artefactos para una replicación posible
+- Adopción institucional, trabajo, autoridad epistémica y efectos sociales
+	como objetos distintos del comportamiento del modelo en laboratorio
+- Qué pueden aportar los LLMs a la teoría social y qué no sustituyen
+- Conexión con @sec-disenos, @sec-muestreo y @sec-evaluacion-llm
+- Ejemplo latinoamericano planificado: contrastar participantes sintéticos con
+	distribuciones de LAPOP o Latinobarómetro sin tratar la imitación como muestra
+-->
+
+## Mil respuestas sintéticas siguen siendo cero personas entrevistadas
+
+Un modelo puede imitar distribuciones conocidas y producir variación convincente. Eso no convierte sus salidas en opiniones públicas ni sus personajes en participantes.

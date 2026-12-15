@@ -27,6 +27,9 @@ _freeze/
 __pycache__/
 *.py[cod]
 
+# Base generada del catálogo de casos
+/casos-investigacion/casos.sqlite
+
 # Archivos del proyecto viejo
 _build.sh
 _deploy.sh

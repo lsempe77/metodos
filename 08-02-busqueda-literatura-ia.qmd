@@ -1,0 +1,23 @@
+# Buscar literatura sin fabricar una revisión {#sec-ia-literatura}
+
+<!-- ESQUELETO — Ronda 14. Objetivo: 4.500 palabras. Estado del arte 2026.
+Contenido planificado:
+- Descubrimiento, búsqueda, recuperación y cribado: cuatro tareas distintas
+- Expandir consultas y vocabulario sin delegar los criterios de inclusión
+- Bases bibliográficas, buscadores semánticos y chatbots: cobertura comparada
+- Recall y precisión: por qué una lista plausible puede omitir la mitad del campo
+- Citas inventadas, metadatos mezclados y artículos reales que no dicen lo citado
+- Literatura en español y América Latina frente al sesgo de cobertura anglófono
+- Cribado asistido: muestreo de control, doble revisión y reglas de detención
+- Búsqueda actualizable y registro reproducible de consultas, fechas y versiones
+- Paywalls, OCR y texto incompleto: qué documento vio realmente el modelo
+- Protocolo de verificación: abrir, localizar el pasaje y registrar los límites
+- Cuándo la asistencia mejora el cribado frente a búsqueda y revisión manual
+- Conexión con @sec-revision-literatura y @sec-sintesis
+- Ejemplo latinoamericano planificado: comparar cobertura de SciELO y Redalyc
+	con un buscador semántico entrenado sobre literatura mayoritariamente anglófona
+-->
+
+## Una bibliografía plausible puede estar completamente equivocada
+
+El problema más peligroso de pedirle literatura a un LLM no es que invente un título absurdo. Es que fabrique una referencia que se parece exactamente a la que esperabas encontrar.

@@ -1,0 +1,22 @@
+# Extraer y sintetizar evidencia con IA {#sec-ia-sintesis}
+
+<!-- ESQUELETO — Ronda 14. Objetivo: 4.500 palabras. Estado del arte 2026.
+Contenido planificado:
+- Del PDF a la evidencia: texto, OCR, diseño de página, figuras, tablas y anexos
+- Esquemas de extracción estructurada y definiciones operacionales de cada campo
+- Respuestas ancladas en pasajes: cita, página, tabla y contexto suficiente
+- Resumir no es sintetizar: convergencia, heterogeneidad y contraevidencia
+- Extracción doble humano-humano, humano-modelo y modelo-modelo
+- Muestras de auditoría, adjudicación y estimación de tasas de error
+- Propagación del error: una celda incorrecta puede cambiar una síntesis completa
+- Contextos largos, fragmentación y pérdida de información entre documentos
+- Salidas estructuradas, validación de esquema y trazabilidad por afirmación
+- Cuándo automatizar por volumen y cuándo el costo del error lo vuelve absurdo
+- Conexión con @sec-sintesis, @sec-ia-literatura y @sec-rag-agentes
+- Ejemplo latinoamericano planificado: extraer resultados de informes escaneados
+	de políticas sociales en español y portugués y auditar la pérdida por OCR
+-->
+
+## Resumir cien artículos mal no produce una revisión sistemática
+
+La automatización permite cometer el mismo error cien veces antes del almuerzo. El volumen deja de ser una ventaja cuando nadie puede reconstruir de qué pasaje salió cada afirmación.

@@ -103,7 +103,7 @@ El error inmortal. "Los países con más consumo de chocolate tienen más premio
 
 Lo más peligroso de este error no es cuando es obvio (como el chocolate), sino cuando es sutil. "Los estudiantes que asisten a tutorías tienen mejores notas, ergo las tutorías funcionan." Quizás. O quizás los estudiantes más motivados son los que asisten a tutorías *y* los que sacan mejores notas. La motivación es la variable oculta, no la tutoría.
 
-Establecer causalidad requiere diseños específicos (ver @disenos). No basta con controlar variables en una regresión. Si Kahneman nos enseñó algo, es que nuestro cerebro está diseñado para ver patrones causales donde solo hay correlaciones [@kahneman2011]. Es un sesgo cognitivo. Combatirlo requiere esfuerzo consciente.
+Establecer causalidad requiere diseños específicos (ver @sec-disenos). No basta con controlar variables en una regresión. Si Kahneman nos enseñó algo, es que nuestro cerebro está diseñado para ver patrones causales donde solo hay correlaciones [@kahneman2011]. Es un sesgo cognitivo. Combatirlo requiere esfuerzo consciente.
 
 ### 12. El p-value como dios
 

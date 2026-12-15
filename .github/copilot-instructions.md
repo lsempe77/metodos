@@ -11,8 +11,8 @@
 **Autor:** Lucas Sempé
 **Formato:** Quarto Book (`.qmd`), salida a `docs/`
 **Idioma:** Español latinoamericano
-**Alcance:** Handbook de referencia. 49 capítulos en 8 partes, objetivo 200.000–220.000 palabras.
-**Cobertura:** Cuantitativo, cualitativo, small-n y mixto, con rigor técnico equivalente.
+**Alcance:** Handbook de referencia. 58 capítulos en 9 partes, objetivo 260.000–270.000 palabras.
+**Cobertura:** Cuantitativo, cualitativo, small-n, mixto e IA generativa como herramienta, instrumento y objeto de investigación, con rigor técnico equivalente.
 
 No es un manual introductorio. Es una obra de consulta que se lee de forma no lineal. Cada capítulo debe funcionar de manera razonablemente autónoma, con referencias cruzadas explícitas a los capítulos que lo sostienen.
 
@@ -195,6 +195,30 @@ KaTeX. Inline con `$…$`, bloque con `$$…$$`. Solo cuando la fórmula clarifi
 - No usar como única verificación el título, un fragmento de buscador ni el resumen de otra persona. Para afirmaciones específicas, revisar el texto original y registrar página, sección, tabla o pasaje. Si el texto no está disponible, reducir la precisión de la afirmación o buscar otra fuente.
 - Toda cifra empírica, fecha controvertible, atribución histórica y afirmación sobre el estado actual de la evidencia lleva cita. El conocimiento básico estable no necesita una cita ornamental por oración.
 - En debates reales, incluir las posiciones rivales con sus mejores fuentes. La cantidad de citas no sustituye la contraevidencia.
+
+### Capítulos sobre IA y LLMs
+
+- Distinguir siempre **modelo**, **producto** y **sistema**. Una interfaz puede añadir búsqueda, memoria, filtros y herramientas que no pertenecen al modelo base.
+- Toda afirmación empírica sobre capacidades identifica, cuando la fuente lo permite: modelo o sistema, versión, fecha, tarea, idioma, conjunto de evaluación, métrica y baseline. "Los LLMs pueden…" sin ese alcance es una generalización vacía.
+- Tratar prompts, ejemplos, corpus de recuperación, herramientas y parámetros como partes del método. Si cambiar uno puede cambiar el resultado, se registra y se versiona.
+- No atribuir mente, intención, comprensión ni agencia por comodidad retórica. Si se usa lenguaje antropomórfico, se aclara qué comportamiento observable designa.
+- Un benchmark no demuestra validez para una investigación concreta. Se exige evaluación sobre la tarea y población de uso, con análisis de errores, subgrupos, incertidumbre y deriva temporal.
+- La salida de un modelo no es evidencia de la afirmación que contiene. Citas, datos y hechos se verifican en la fuente original mediante el mismo protocolo bibliográfico del resto del libro.
+- Comparar contra un baseline humano **y** uno no-IA cuando corresponda. La pregunta no es solo si el modelo funciona, sino si mejora una alternativa más simple bajo el costo de error relevante.
+- En anotación, extracción y medición, separar desarrollo de evaluación, usar muestra ciega y volver a validar después de cambiar modelo, prompt o proveedor.
+- Las políticas editoriales, condiciones de servicio y capacidades de productos llevan fecha y fuente oficial. No extrapolar una política institucional a toda la academia.
+- Incorporar fallos y contraevidencia. Evitar por igual la publicidad de proveedores y el catastrofismo que trata toda asistencia como fraude.
+- Incluir diversidad lingüística y contexto latinoamericano: desempeño en español y portugués, variedades regionales, lenguas con menos recursos, soberanía de datos, costo y dependencia de proveedores.
+- No convertir ningún capítulo en tutorial de una marca. Las interfaces concretas son ejemplos fechados; la unidad pedagógica es la tarea, el error y su validación.
+
+### Catálogo de investigación problemática
+
+- La fuente de verdad es `casos-investigacion/`; `casos.sqlite` es un artefacto local generado y no se versiona.
+- El catálogo incluye mala metodología, controversias éticas, retractaciones, fallos de replicación, hoaxes y mala conducta adjudicada. No reducirlo a escándalos ni usarlo como lista de villanos.
+- Separar siempre `case_class`, `evidence_status`, `publication_status` y `problem_code`. Un paper malo no es fraude; una retractación no identifica automáticamente al responsable; una réplica fallida no demuestra mala conducta.
+- No incorporar acusaciones personales no resueltas. Para atribuir fraude, fabricación, plagio o mala conducta a una persona se exige una resolución institucional, regulatoria o judicial que lo haga.
+- Gelman, Retraction Watch, Data Colada, PubPeer, detectores automáticos y periodismo sirven para descubrir o contextualizar casos según su rol. No copiar su selección ni su prosa y no tratarlos como adjudicación cuando no lo son.
+- Antes de usar un caso en un capítulo, ejecutar `python scripts/validar_casos.py`, leer las fuentes primarias y oficiales enlazadas y citar en el capítulo las entradas pertinentes de `book.bib`. El catálogo no reemplaza el protocolo bibliográfico.
 
 ---
 

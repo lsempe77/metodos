@@ -1,0 +1,28 @@
+# Evaluar LLMs sin enamorarse del benchmark {#sec-evaluacion-llm}
+
+<!-- ESQUELETO — Ronda 15. Objetivo: 5.000 palabras. Estado del arte 2026.
+Contenido planificado:
+- Evaluar el sistema y la tarea reales, no la reputación general del modelo
+- Definir constructo, unidad, universo, criterio y costo de cada error
+- Conjuntos de desarrollo, prueba ciega y contaminación del benchmark
+- Baselines humanos y no-IA: acuerdo y techo empírico antes del umbral
+- Métricas por tarea, intervalos de incertidumbre y análisis por subgrupos
+- Taxonomías de error que permiten corregir el sistema
+- Evaluación longitudinal: deriva de modelo, corpus, proveedor y política
+- LLM-as-a-judge: sesgo de posición, estilo, auto-preferencia y calibración humana
+- Robustez a paráfrasis, idioma, longitud, ruido y casos adversariales
+- Evaluación multilingüe por idioma, país y variedad regional; no tratar
+	"español" ni "portugués" como grupos homogéneos
+- Calidad, latencia, costo, privacidad y disponibilidad como resultados conjuntos
+- Prerregistro de criterios y prohibición de mover el umbral después de mirar
+- Fine-tuning y cambios de prompt reinician la evaluación: no heredan la validez
+- Frontera: este capítulo evalúa la tarea y el sistema completos; el diseño
+	específico de un codificador como instrumento pertenece a @sec-llm-codificacion
+- Conexión con @sec-inferencia, @sec-medicion y @sec-ia-investigacion
+- Ejemplo latinoamericano planificado: evaluar una tarea de clasificación en
+	español, portugués y variedades regionales con baseline humano y no-IA
+-->
+
+## El mejor modelo del ranking puede ser el peor para tu estudio
+
+Un benchmark agrega tareas, idiomas y errores con una regla que quizá no tiene nada que ver con tu pregunta. Copiar su ganador es seleccionar un instrumento por publicidad comparativa.

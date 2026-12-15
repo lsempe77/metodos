@@ -1,0 +1,24 @@
+# Prompts, RAG, agentes y flujos reproducibles {#sec-rag-agentes}
+
+<!-- ESQUELETO — Ronda 15. Objetivo: 5.000 palabras. Estado del arte 2026.
+Contenido planificado:
+- Prompt como especificación incompleta: contexto, tarea, restricciones y salida
+- Ejemplos, descomposición y herramientas: cuándo ayudan y cuándo inducen respuesta
+- RAG: recuperación, segmentación, ranking, contexto y generación como errores separables
+- Una respuesta con citas puede seguir sin estar respaldada por las citas
+- Agentes: modelo, herramientas, memoria, estado, bucles y condición de detención
+- Automatización de flujos frente a conversación improvisada
+- Inyección de prompts, documentos hostiles y permisos excesivos
+- Observabilidad: trazas, entradas, salidas, versiones, costos y fallos parciales
+- Reintentos, variación estocástica e idempotencia
+- Versionar prompts, corpus, modelos, dependencias y criterios de aceptación
+- Cuándo un script determinista es mejor que un agente
+- Conexión con @sec-ia-sintesis, @sec-ia-codigo, @sec-reproducibilidad
+	y @sec-ml-texto
+- Ejemplo latinoamericano planificado: RAG sobre diarios oficiales y legislación
+	nacional con documentos que contienen instrucciones hostiles
+-->
+
+## Un agente es un bucle con credenciales
+
+La palabra "agente" suena a autonomía inteligente. En la práctica suele significar que un modelo puede equivocarse varias veces seguidas y además tiene permiso para tocar cosas.

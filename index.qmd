@@ -1,55 +1,70 @@
----
-engine: knitr
----
-
-```{r}
-#| label: setup
-#| include: false
-knitr::opts_chunk$set(echo = FALSE, message = FALSE, comment = '')
-```
-
 # ¡Bienvenidos! {.unnumbered}
 
-Este libro es fruto de muchas conversaciones, errores y experiencias en el mundo académico. Entré a la vida acádemica tardíamente, aunque he estudiado mucho y variadas cosas. He sido (y lo seré) desordenado en los procesos de aprendizaje, y con ello, he perdido mucho tiempo en cosas inútiles o, lo más frecuente, cometí errores repetidamente ("el que se golpea la cabeza una vez es un descuidado; el que se golpea la cabeza en el mismo lugar es un tonto").
+```{r}
+#| include: false
 
-No está dirigido a ti, que sabes todo. Está dirigido a mi mismo, para recordarme de las cosas que hice mal, y algunas que me ligaron. Está pensando para el estudiante de pregrado o post-grado (sí, haré algunas distinciones) que quiera aprender a investigar.
+book_config <- yaml::read_yaml("_quarto.yml")
+book_chapter_files <- unlist(book_config$book$chapters, use.names = FALSE)
+book_chapter_count <- sum(grepl("^[0-9]{2}-[0-9]{2}-.+\\.qmd$", book_chapter_files))
+book_chapter_label <- if (book_chapter_count == 1) "capítulo" else "capítulos"
+```
 
-No necesariamente seguiré la habitual lógica en la enseñanza de metodología de la investigación. Intentaré dar ejemplos, mostrar errores, sugerir rutas, y así acercar la rigurosidad metodológica a los problemas y desafíos de la investigación en ciencias sociales.
+Este libro es fruto de muchas conversaciones, errores y experiencias en el mundo académico. Entré a la vida académica tardíamente, aunque he estudiado mucho y cosas muy variadas. He sido —y probablemente seguiré siendo— desordenado en los procesos de aprendizaje. Con ello he perdido tiempo en cosas inútiles y, con mayor frecuencia, he cometido los mismos errores repetidamente: "el que se golpea la cabeza una vez es un descuidado; el que se golpea la cabeza en el mismo lugar es un tonto".
+
+No está dirigido a ti, que sabes todo. Está dirigido, en parte, a mí mismo: para recordarme las cosas que hice mal y algunas que, a pesar del caos, me ligaron. También está pensado para el estudiante de pregrado o posgrado que quiere aprender a investigar, para el investigador que ya empezó pero sospecha que algo no cuadra y para quien necesita consultar un método sin tragarse primero cuatrocientas páginas de ceremonia académica.
+
+No seguiré siempre la lógica habitual con la que se enseña metodología. Daré ejemplos, mostraré errores y sugeriré rutas para acercar el rigor metodológico a los problemas reales de la investigación en ciencias sociales. Cuando una fórmula haga falta, aparecerá. Cuando no haga falta, no la pondré para que el libro parezca más serio.
+
+Este tampoco es un manual corto que pretende llevarte de cero a una tesis en diez pasos. Es un *handbook* de consulta: `r book_chapter_count` `r book_chapter_label` sobre diseño, inferencia, producción de datos, análisis cuantitativo, cualitativo, comparado y mixto, además de una parte completa sobre inteligencia artificial y LLMs. Puedes leerlo en orden, pero está construido para que vuelvas a él cuando algo se rompa. Algo siempre se rompe.
+
+La idea que une todo el recorrido es sencilla de enunciar y bastante más difícil de practicar:
+
+> **La investigación en ciencias sociales requiere honestidad intelectual: con tus datos, con tus sesgos, con tus limitaciones y con tu lector.**
 
 ## Para quién es este libro
 
 - **Estudiantes de pregrado y posgrado** en ciencias sociales en América Latina que están por iniciar (o ya están en) su tesis.
 - **Personas que encuentran aburrida la metodología** (y con razón: tal como suele enseñarse, lo es).
 - **Investigadores junior** que quieren mejorar su práctica y entender por qué hacen lo que hacen.
+- **Investigadores formados** que necesitan consultar un diseño o método específico, incluidas sus trampas.
 - **Gente curiosa** que quiere entender cómo funciona la producción de conocimiento en ciencias sociales.
 
-No está pensado para expertos en metodología (aunque espero que incluso ellos encuentren algo útil). Está pensado para el que necesita un empujón, una guía honesta, y quizás una carcajada en el camino.
+No necesitas leerlo como especialista. Tampoco voy a tratarte como si fueras incapaz de entender una idea difícil. Está pensado para quien necesita una guía honesta, una obra de referencia y quizá una carcajada en el camino. Si eres experto en metodología, espero que encuentres argumentos con los que discutir. Eso también cuenta como uso.
 
 ## Qué esperar (y qué no)
 
-**Sí vas a encontrar:**
+Vas a encontrar explicaciones directas, sin lenguaje arcano innecesario, y ejemplos concretos con prioridad para América Latina y el mundo hispanohablante. También encontrarás opiniones honestas —a veces incómodas— sobre cómo funciona la academia. No fingiré neutralidad: tengo posturas y las explicito para que puedas discutirlas, en lugar de esconderlas detrás de una voz impersonal que pretende venir directamente de la montaña del conocimiento.
 
-- Explicaciones directas, sin lenguaje arcano innecesario.
-- Ejemplos reales, la mayoría latinoamericanos.
-- Errores comunes señalados con nombre y apellido.
-- Ejercicios prácticos que puedes aplicar a tu propia investigación.
-- Opiniones honestas (a veces incómodas) sobre cómo funciona la academia.
-- Gráficos, tablas y código R cuando aportan.
+Los ejemplos no están para decorar una definición. A lo largo del libro aparecerán diseños rotos, inferencias que no se sostienen, controversias éticas, fallos de replicación, retractaciones, artículos falsos, *hoaxes*, fallos editoriales y casos de mala conducta oficialmente establecida. Algunos son escándalos conocidos; otros son investigaciones perfectamente sinceras que salieron mal. Me interesan por lo que permiten aprender: qué falló, cómo podía haberse detectado y qué habría que hacer distinto.
 
-**No vas a encontrar:**
+Esas categorías no son intercambiables. Un paper malo no es fraude; una retractación no identifica automáticamente al responsable; un fallo de replicación no demuestra mala conducta; una crítica, por feroz que sea, no equivale a una resolución oficial. Los errores tendrán nombre y apellido cuando la evidencia lo permita. Las acusaciones no resueltas no se convertirán en hechos solo porque produzcan una historia más entretenida.
 
-- Formalismo por el formalismo.
-- Neutralidad fingida. Tengo posturas, y las explicito.
-- La ilusión de que investigar es un proceso limpio y ordenado.
-- Respuestas únicas. En metodología, casi todo depende del contexto.
+Cada capítulo incluye instrumentos para llevar el argumento a tu propia investigación: ejercicios prácticos, fuentes verificadas, contraevidencia y límites explícitos. Habrá gráficos, tablas y código cuando hagan trabajo analítico, no para vestir de ciencia una página. Los métodos cuantitativos, cualitativos, comparados y mixtos recibirán el mismo estándar de rigor; el pluralismo metodológico no significa que todo valga.
+
+No vas a encontrar formalismo por el formalismo, un método que sirva para todas las preguntas ni la ilusión de que investigar es un proceso limpio y ordenado. Tampoco encontrarás tutoriales de software disfrazados de capítulos. El contexto importa, pero no rescata cualquier decisión metodológica; reconocer los límites de una inferencia no es relativismo, sino una parte bastante elemental de la honestidad intelectual.
 
 ## Lógica y estructura de este libro
 
-Este libro se escribe en cuanto se va usando para enseñar. La estructura sigue los pasos del proceso de investigación, aunque no necesariamente en la secuencia lineal que otros manuales proponen:
+Este libro se escribe mientras se usa para enseñar. Su estructura acompaña el proceso de investigación, pero no finge que ese proceso sea lineal:
 
-- **Parte I (Los cimientos):** Qué es investigar, cómo pensamos sobre la realidad (paradigmas), conceptos básicos, y la ética que lo sostiene todo.
-- **Parte II (El diseño):** De la pregunta al plan de investigación: pregunta, revisión de literatura, marco teórico, hipótesis, enfoques y diseños.
-- **Parte III (La ejecución):** Manos a la obra: muestreo, recolección de datos, análisis, evaluación de impacto, métodos comparados, y visualización.
-- **Parte IV (El cierre):** Comunicar lo que encontraste: escritura, resultados, errores comunes, y la vida después de la tesis.
+- **Parte I — Fundamentos.** Empieza por una pregunta que suele saltarse demasiado rápido: qué significa investigar y para qué demonios lo hacemos. Examina los paradigmas desde los que construimos conocimiento, la crisis de replicación, el papel de la ideología y las obligaciones éticas que aparecen antes de abrir una base de datos o entrar al campo. La idea es dejar claro desde el comienzo que el método no es una colección de técnicas neutrales: cada decisión presupone algo sobre qué existe, qué podemos conocer y qué estamos dispuestos a hacer para conocerlo.
+
+- **Parte II — El diseño.** Sigue el trayecto que va desde una inquietud todavía borrosa hasta una pregunta investigable. Revisa cómo buscar y sintetizar literatura sin producir un inventario de PDFs, cómo construir un marco teórico que haga algo más que exhibir autores, cómo formular hipótesis y cómo pasar de conceptos a indicadores. Aquí se cometen algunos de los errores más caros de toda investigación: responder con precisión una pregunta irrelevante, medir muy bien algo que no era el concepto de interés o descubrir demasiado tarde que los datos nunca podían responder la pregunta original.
+
+- **Parte III — Inferencia y causalidad.** Se ocupa del salto entre lo que observaste y lo que afirmas saber. Presenta probabilidad, incertidumbre, valores $p$, DAGs, razonamiento bayesiano y causalidad en pocos casos como lenguajes para pensar problemas, no como credos rivales cuyos seguidores deban insultarse en congresos. El hilo conductor es la disciplina de no afirmar más de lo que permite el diseño: distinguir azar de sesgo, asociación de causalidad y ausencia de evidencia de evidencia de ausencia.
+
+- **Parte IV — Estrategias de diseño.** Compara enfoques cuantitativos, cualitativos y mixtos desde las preguntas que pueden responder y los errores a los que están expuestos. Discute diseños de investigación, integración de métodos, selección de casos, muestreo y potencia. No parte de la pregunta habitual —“¿qué método quiero usar?”—, sino de la que debería venir primero: “¿qué tendría que observar para sostener esta afirmación?”. Elegir una técnica favorita y luego buscarle una pregunta es poner el carro delante de los caballos, aunque el carro venga con un paquete estadístico elegante.
+
+- **Parte V — Producción de datos.** Trata los datos como algo que se produce mediante decisiones, relaciones e instrumentos, no como objetos inocentes que estaban esperando en una carpeta. Examina encuestas, experimentos de encuesta, entrevistas, métodos grupales, etnografía, archivos, fuentes secundarias y datos digitales. También enfrenta faltantes, valores atípicos y error de medición, porque la limpieza no empieza después de recolectar: comienza al decidir a quién preguntar, qué registrar, qué queda fuera y qué relación de poder hace posible la respuesta.
+
+- **Parte VI — Análisis cuantitativo.** Va desde la exploración descriptiva hasta regresión, resultados limitados, modelos jerárquicos, panel, supervivencia, medición latente, evaluación de impacto y *machine learning*. Los capítulos se organizan alrededor de aquello que rompe el análisis: supuestos indefendibles, errores estándar equivocados, dependencia ignorada, escalas que no miden lo mismo entre grupos, comparaciones sin contrafactual y algoritmos que predicen bien por razones inútiles. Habrá fórmulas y código cuando aclaren el problema, pero el objetivo no es enseñar a presionar botones sino a reconocer cuándo el resultado que sale de ellos no merece confianza.
+
+- **Parte VII — Análisis cualitativo y comparado.** Desarrolla codificación, análisis temático, teoría fundamentada, análisis narrativo y del discurso, QCA, *process tracing*, estudios de caso y análisis histórico comparado. Le presta la misma atención al error que la parte cuantitativa: códigos sin criterio, selección de evidencia por conveniencia, mecanismos reconstruidos después de conocer el desenlace y conceptos que cambian de significado a mitad del argumento. El rigor cualitativo no consiste en imitar una regresión ni en declarar que toda interpretación es igualmente válida; consiste en hacer visible cómo llegaste desde el material empírico hasta la conclusión y qué evidencia podría obligarte a revisarla.
+
+- **Parte VIII — Inteligencia artificial y LLMs.** Examina la IA generativa como herramienta, instrumento de medición y objeto de investigación. Cubre fundamentos, búsqueda bibliográfica, extracción y síntesis de evidencia, escritura, código, codificación, *prompts*, RAG, agentes, evaluación, privacidad, autoría y gobernanza. La pregunta no será si un modelo “es inteligente”, sino qué tarea realiza, bajo qué condiciones, comparado con qué alternativa y con qué costo cuando se equivoca. Una salida convincente no es evidencia, un *benchmark* no garantiza validez para tu estudio y una interfaz comercial no debe confundirse con el modelo que lleva debajo.
+
+- **Parte IX — Comunicación y oficio.** Cierra con visualización, escritura, presentación de resultados, reproducibilidad, errores frecuentes y la vida después de la tesis. Comunicar no es maquillar al final lo que ocurrió antes: una figura puede revelar un patrón o esconderlo, una discusión puede reconocer incertidumbre o sepultarla y un archivo mal organizado puede volver irreproducible un análisis correcto. Esta parte trata la escritura y el flujo de trabajo como componentes del método, y también reconoce algo que los manuales suelen omitir: investigar incluye revisiones, rechazos, archivos perdidos, decisiones profesionales y bastante trabajo poco glorioso.
+
+Puedes avanzar de principio a fin si estás empezando. Si ya investigas, entra por el problema que tienes enfrente. Si vienes a consultar, usa las tablas, figuras, advertencias y ejercicios como instrumentos de auditoría de tu propio trabajo.
 
 Cada capítulo termina con un ejercicio práctico. **Hazlos.** Leer sobre metodología sin practicar es como leer sobre natación sin meterse al agua.

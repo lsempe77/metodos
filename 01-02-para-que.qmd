@@ -18,7 +18,7 @@ Aquí va una distinción crucial que muchos no entienden (o no quieren entender)
 
 Investigar es hacerte una pregunta genuina —una donde realmente no sabes la respuesta— y diseñar un proceso riguroso para encontrarla. Implica aceptar que podrías estar equivocado. Implica estar dispuesto a cambiar de opinión si la evidencia te lo exige.
 
-¿Suena fácil? No lo es. Nuestro cerebro está diseñado para confirmar lo que ya creemos (se llama **sesgo de confirmación**, y es brutal). Daniel Kahneman dedicó décadas a demostrar que nuestro pensamiento está plagado de atajos mentales que nos llevan a conclusiones erróneas con una confianza injustificada [@kahneman2012]. Pero un buen investigador aprende a pelear contra sus propios sesgos. No los elimina —eso es imposible—, pero los reconoce y los controla.
+¿Suena fácil? No lo es. Nuestro cerebro está diseñado para confirmar lo que ya creemos (se llama **sesgo de confirmación**, y es brutal). Daniel Kahneman dedicó décadas a demostrar que nuestro pensamiento está plagado de atajos mentales que nos llevan a conclusiones erróneas con una confianza injustificada [@kahneman2011]. Pero un buen investigador aprende a pelear contra sus propios sesgos. No los elimina —eso es imposible—, pero los reconoce y los controla.
 
 Carl Sagan tenía una frase perfecta para esto: "Las afirmaciones extraordinarias requieren evidencia extraordinaria" [@sagan1997]. Simple. Demoledora. Y casi nadie la aplica.
 

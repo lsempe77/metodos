@@ -68,15 +68,26 @@ book:
         - 07-04-process-tracing.qmd
         - 07-05-estudios-caso.qmd
         - 07-06-rigor-cuali.qmd
-    - part: "Parte VIII — Comunicación y oficio"
+    - part: "Parte VIII — Inteligencia artificial y LLMs"
       chapters:
-        - 08-01-visualizacion.qmd
-        - 08-02-escribir.qmd
-        - 08-03-resultados.qmd
-        - 08-04-reproducibilidad.qmd
-        - 08-05-ia-investigacion.qmd
-        - 08-06-errores.qmd
-        - 08-07-despues.qmd
+        - 08-01-fundamentos-llm.qmd
+        - 08-02-busqueda-literatura-ia.qmd
+        - 08-03-extraccion-sintesis-ia.qmd
+        - 08-04-escritura-ia.qmd
+        - 08-05-codigo-analisis-ia.qmd
+        - 08-06-codificacion-medicion-llm.qmd
+        - 08-07-prompts-rag-agentes.qmd
+        - 08-08-evaluacion-llm.qmd
+        - 08-09-integridad-gobernanza-ia.qmd
+        - 08-10-llm-objeto-investigacion.qmd
+    - part: "Parte IX — Comunicación y oficio"
+      chapters:
+        - 09-01-visualizacion.qmd
+        - 09-02-escribir.qmd
+        - 09-03-resultados.qmd
+        - 09-04-reproducibilidad.qmd
+        - 09-05-errores.qmd
+        - 09-06-despues.qmd
     - 99-references.qmd
 
 bibliography:

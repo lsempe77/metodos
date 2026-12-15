@@ -1,0 +1,25 @@
+# Código y análisis con copilotos {#sec-ia-codigo}
+
+<!-- ESQUELETO — Ronda 14. Objetivo: 5.000 palabras. Estado del arte 2026.
+Contenido planificado:
+- Generar, explicar, depurar y revisar código son tareas con riesgos distintos
+- Código que ejecuta no es código correcto: pruebas contra resultados conocidos
+- APIs y paquetes inventados, versiones incompatibles y defaults invisibles
+- Análisis de datos por conversación: de la pregunta al comando verificable
+- Fuga entre entrenamiento y prueba inducida por sugerencias del asistente
+- Gráficos convincentes que calculan otra cosa
+- Sandboxes, permisos mínimos, secretos y ejecución de código no confiable
+- Datos sensibles enviados a servicios externos sin autorización
+- Datos sintéticos para probar pipelines, proteger acceso o aumentar entrenamiento:
+	utilidad, fidelidad, fuga y prohibición de tratarlos como observaciones reales
+- Cuadernos, scripts, entornos y registro de prompts materialmente relevantes
+- Revisión humana, pruebas automatizadas y validación sustantiva del resultado
+- Cuándo un modelo local reduce riesgo y cuándo solo reduce capacidad
+- Conexión con @sec-reproducibilidad y los capítulos de la Parte VI
+- Ejemplo latinoamericano planificado: generar datos de prueba con la estructura
+	de ENAHO sin presentarlos como hogares peruanos observados
+-->
+
+## Que el código corra solo demuestra que la computadora no se quejó
+
+Un copiloto puede arreglar un error de sintaxis y, en la misma respuesta, cambiar silenciosamente la población analizada. La consola queda verde. La inferencia queda rota.

@@ -9,7 +9,8 @@ Contenido planificado:
 - Sesgo de publicación: gráficos de embudo, p-curve, selection models
 - Síntesis cualitativa: meta-etnografía, síntesis temática
 - Revisiones rápidas y de alcance (scoping)
-- Herramientas de IA para cribado y sus riesgos (ver @sec-ia-investigacion)
+- Herramientas de IA para cribado (ver @sec-ia-literatura) y extracción
+	estructurada (ver @sec-ia-sintesis), sin delegar criterios ni adjudicación
 -->
 
 ## Un estudio no es evidencia

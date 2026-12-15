@@ -1,0 +1,28 @@
+# Qué hace un LLM (y qué no) {#sec-ia-investigacion}
+
+<!-- ESQUELETO — Ronda 14. Objetivo: 5.500 palabras. Estado del arte 2026.
+Capítulo panorámico y fundamento conceptual de la Parte VIII.
+Contenido planificado:
+- Qué predice un modelo de lenguaje: tokens y distribución del siguiente token
+- Preentrenamiento, ajuste de instrucciones, preferencias y guardrails
+- Ventana de contexto, memoria aparente y límites de recuperación
+- Temperatura, muestreo, semillas y por qué la misma pregunta cambia de respuesta
+- Fluidez no es verdad: por qué alucinar no es una falla periférica
+- Modelo, producto y sistema: distinguir pesos, interfaz, herramientas y búsqueda
+- Modelos multimodales: texto, imagen, audio y video; OCR y transcripción como mediciones
+- Prompts, RAG, fine-tuning, LoRA/adaptadores: qué personaliza cada estrategia
+- Modelos abiertos, cerrados, locales y de frontera: privacidad, calidad y reproducibilidad
+- Cuantización y destilación: modelos pequeños, costo y pérdida de capacidad
+- Versionado, deriva y obsolescencia de cualquier afirmación sobre "ChatGPT"
+- Antropomorfismo: agencia aparente, razonamiento y lenguaje mentalista
+- Mapa de usos y riesgos que desarrollan @sec-ia-literatura,
+  @sec-ia-codigo, @sec-evaluacion-llm y @sec-ia-gobernanza
+- Ejemplo latinoamericano planificado: comparar transcripción y clasificación
+    en español rioplatense, español andino y portugués brasileño
+-->
+
+## La herramienta que inventa referencias con total seguridad
+
+Un modelo de lenguaje puede producirte quince citas perfectamente formateadas, con autores plausibles, revistas reales y años coherentes. Cuatro de ellas pueden no existir.
+
+No es un defecto que se vaya a corregir del todo: es una consecuencia de cómo funcionan estos sistemas. La pregunta práctica, en 2026, no es si vas a usar IA en tu investigación. Es qué usos son legítimos, cuáles hay que declarar y cuáles son directamente fraude.
