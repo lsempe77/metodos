@@ -1,92 +1,178 @@
 # ¿Otro libro más? {#sec-intro}
 
-***¿Para qué otro libro de metodología de la investigación?***
+Investigar sería mucho más fácil si los manuales dijeran la verdad desde la primera página: **el proceso casi nunca ocurre en el orden en que después lo contamos**.
 
-Antes de responder la pregunta planteada, aquí va la enseñanza #1 sobre la investigación: HACERSE PREGUNTAS (INTERESANTES) ES EL PRIMER PASO FUNDAMENTAL PARA SER UN INVESTIGADOR. Si no te haces preguntas (o no te las hiciste de chiquitito), sugiero que busques otra línea de desarrollo personal y profesional. El investigador es un curioso, un inconformado con la realidad, un sabueso de la verdad.
+La pregunta cambia cuando lees algo que contradice tu intuición. El instrumento falla en la prueba piloto. La variable disponible no mide el concepto que te interesa. Una entrevista desarma la explicación que parecía brillante en el escritorio. El resultado principal desaparece cuando corriges un error. Luego llega el documento final, prolijo y lineal, y finge que todo estaba previsto desde el comienzo.
 
-En mi experiencia en la docencia universitaria, en la investigación académica y aplicada, así como en mi rol de autor, editor y revisor de artículos de revistas científicas me encuentro con 3 grandes desafíos/frustraciones.
+Ese orden retrospectivo es útil para comunicar. El problema empieza cuando lo confundimos con una descripción de cómo se produce conocimiento. Entonces una tesis parece una receta: pregunta, marco teórico, método, resultados, conclusiones. Cinco casillas, una fecha de entrega y listo. Si fuera tan sencillo, las universidades no acumularían proyectos con capítulos impecablemente titulados que no sostienen un argumento reconocible.
 
-**Frustración #1: los manuales no reflejan la realidad.** Los manuales de metodología de investigación, y en muchos casos, las clases, están llenas de formalismos, lenguaje arcano, explican casos irreales (por lo sencillo o claros), no apuntan errores y problemas en el proceso, y encasillan todo en categorías, etiquetas y acciones donde todo ocurre de forma lineal, ordenada y limpia. ¡Pero en la vida real, nada de eso ocurre!
+Este libro existe por tres frustraciones.
 
-**Frustración #2: los productos de investigación están desconectados.** En mi lectura de documentos de investigación: primero, muchos diseños de proyectos de investigación no parecen estar bien estructurados. Ello, entre otros, se nota en que muchos no entienden la utilidad (y la diferencia) entre un marco teórico y una revisión de literatura académica; donde los resultados encontrados suelen estar (casi) completamente desconectados de las anteriores.
+La primera es que **los manuales suelen limpiar el proceso hasta volverlo irreconocible**. Presentan ejemplos donde la pregunta ya está bien formulada, los datos existen, las categorías encajan y el método correcto espera pacientemente a ser elegido. En una investigación real, cada una de esas cosas puede salir mal. A veces salen mal todas juntas, porque la realidad tiene ese sentido del humor.
 
-Como verás, ya empecé a usar términos raros (marco teórico, revisión de literatura, resultados). Poco a poco los iré explicando, no te preocupes.
+La segunda es que **las piezas de una investigación suelen vivir desconectadas**. La revisión de literatura resume textos que nunca vuelven a aparecer. El marco teórico promete una explicación que el análisis no pone a prueba. Las conclusiones responden una pregunta algo distinta de la anunciada. Cada capítulo puede sonar académico por separado y, aun así, el conjunto no investigar nada.
 
-**Frustración #3: la prédica entre apóstoles.** Quizás el punto más polémico (y por ello el subtítulo del libro) es el hecho de que las ciencias sociales necesariamente requieren de una posición personal del investigador. No estudiamos física. ¿Puedes imaginarte a un físico diciendo que no está de acuerdo con la teoría de la gravedad? Estudiamos a las personas, sus entornos, su comportamiento, su individualidad y socialización. Y obviamente, todos tenemos posturas. Suele haber etiquetas para ello (algunas agresivas y otras más amables): zurdo, de derecha, caviar, facho, progre, conserva, etc.
+La tercera es la **prédica entre apóstoles**. Lo polémico (es decir, yo me salgo un poco de lo convencional aquí) es que en las ciencias sociales actuales ocurren dos fenómenos al mismo tiempo. Por un lado, existe la prédica entre apóstoles. Un vegano buscando convencer a otros veganos de los maleficios de la carne. Bueno, ¡ellos ya están convencidos! Y por otro lado, los prejuicios, posturas e ideas previas se ven reflejados en las conclusiones de la investigación. Es poner el carro delante de los caballos.
 
-Lo polémico (es decir, yo me salgo un poco de lo convencional aquí) es que en las ciencias sociales actuales ocurren dos fenómenos al mismo tiempo. Por un lado, existe la prédica entre apóstoles. Un vegano buscando convencer a otros veganos de los maleficios de la carne. Bueno, ¡ellos ya están convencidos! Y por otro lado, los prejuicios/posturas/ideas previas se ven reflejadas en las conclusiones de la investigación (o poner el carro delante de los caballos).
+Entonces es común encontrar que alguien que está de acuerdo (o en desacuerdo) con algo, lo estudia y confirma su postura. Y se lo comunica, con un lenguaje gregario, a los de su misma tribu. Se pierde la capacidad de asombro y la disposición a pensar la pregunta de investigación como un rompecabezas que puede obligarte a reconocer que estabas equivocado, al menos parcialmente. Aquí hay un poco de lo que Kuhn explica magistralmente sobre la tensión que acompaña al cambio de paradigmas científicos [@kuhn1996]. Pero este es un manual de metodología, no de filosofía de la ciencia. Deberías leer el librito o, por lo menos, googlearlo en Wikipedia.
 
-Entonces es común encontrar que alguien que está de acuerdo (o en desacuerdo) con algo, lo estudia y confirma su postura. Y se lo comunica, con un lenguaje gregario, a los de su misma tribu. Se pierde la capacidad de asombro, pensar la pregunta de investigación como un rompecabezas a ser resuelto, con la posibilidad de arriesgarse a estar equivocado (al menos parcialmente). Aquí hay un poco de lo que Kuhn explica magistralmente en cuanto a la tensión de cambiar de paradigmas científicos [@kuhn1996]. Pero este es un manual de metodología y no de filosofía de la ciencia, pero deberías leer el librito o por lo menos googlearlo en Wikipedia.
+Yo creo que eso empobrece la producción de conocimiento y no nos acerca a resolver los problemas. Quienes investigamos en ciencias sociales deberíamos acordarnos de que una finalidad de nuestro esfuerzo es contribuir a la solución de las cosas. Ojo: la denuncia es un paso importante para ello, pero no puede ser el único.
 
-Yo creo que eso empobrece la producción del conocimiento, no nos acerca a resolver los problemas (oh! resulta que los que investigamos en ciencias sociales debiéramos siempre acordarnos de que una finalidad de nuestro esfuerzo es contribuir a la solución de las cosas (ojo que la denuncia es un paso importante para ello también).
+::: {.callout-warning}
+## La receta que este libro no ofrece
+
+No existe una secuencia mecánica que convierta cualquier tema en buena investigación. Sí existen decisiones mejores y peores, errores reconocibles y controles que reducen la posibilidad de engañarte. Este libro trabaja sobre eso.
+:::
 
 ## Lo que este libro propone
 
-Entonces, este manual busca ser una propuesta con una perspectiva un poco diferente (que no debe ser leído aisladamente de los demás). Busca cuestionar al lector sobre sus creencias e invitarlo a salir de su zona de confort. También busca, a través de ejemplos reales, discutir lo complejo de la investigación, apuntando casos reales, problemas comunes y soluciones que permitan que el proceso de escribir una tesis no sea tenebroso sino que lo aproveches de verdad. Y ojalá más gente se anime a entrar al mundo académico (no paga mal, y es entretenido si lo haces bien, y si la burocracia no te mata). Y busca ayudarte de forma concreta en la producción de tu investigación (como si fuera un tutorial, pero la diferencia es que en vez de seguir pasos mecánicamente -lo que habitualmente ocurre en los manuales-, busco generar etapas del proceso que te permitan ir consolidando tu diseño, y avanzando en tu proyecto).
+Este manual no compite con los tratados que enseñan cada método en profundidad. Para eso existen libros enteros sobre regresión, etnografía, inferencia causal o análisis del discurso. Aquí la pregunta es otra: **¿qué suele salir mal cuando eliges, aplicas e interpretas un método?**
 
-### El meta-argumento
+La diferencia importa. Aprender la fórmula de un error estándar no evita que lo calcules bajo un diseño muestral equivocado. Memorizar una tipología de entrevistas no evita que hagas preguntas que sugieren la respuesta. Saber dibujar un DAG no evita que inventes las flechas después de ver los coeficientes. La técnica ayuda, pero no te salva de ti mismo.
+
+@tbl-intro-proceso resume el contraste que recorrerá todo el libro. La tercera columna es la decisiva: no promete eliminar el error, sino volverlo visible antes de que se convierta en conclusión.
+
+| Momento | La versión limpia | Lo que puede ocurrir | Control honesto |
+|---|---|---|---|
+| Pregunta | Nace clara y estable | Cambia al leer o entrar al campo | Registrar qué cambió y por qué |
+| Diseño | Se elige de un menú | Presupuesto, acceso y ética cierran opciones | Ajustar el alcance de la afirmación |
+| Datos | Representan el fenómeno | Hay cobertura, medición y no respuesta imperfectas | Documentar quién o qué quedó fuera |
+| Análisis | Ejecuta un plan | Aparecen decisiones no previstas | Distinguir confirmación de exploración |
+| Escritura | Cuenta lo ocurrido | Tienta ocultar tropiezos y resultados incómodos | Informar decisiones, incertidumbre y límites |
+
+: Del proceso idealizado al control metodológico que permite detectar errores. {#tbl-intro-proceso}
+
+El proceso real se parece más a @fig-intro-ciclo que a una escalera. Volver atrás no es fracaso. Puede ser la decisión más rigurosa de todo el proyecto. Lo deshonesto es volver atrás, cambiar algo importante y escribir después como si nunca hubiera ocurrido.
+
+```{mermaid}
+%%| label: fig-intro-ciclo
+%%| fig-cap: "La investigación como circuito de decisiones revisables. Las flechas de retorno representan correcciones provocadas por problemas de medición, análisis o interpretación. Elaboración propia."
+%%| fig-alt: "Diagrama circular: la pregunta conduce al diseño, el diseño a los datos, los datos al análisis y el análisis a la interpretación; varias flechas regresan a etapas anteriores para mostrar revisión."
+flowchart LR
+	A[Pregunta] --> B[Diseño]
+	B --> C[Datos]
+	C --> D[Análisis]
+	D --> E[Interpretación]
+	E --> F[Comunicación]
+	C -. medición .-> B
+	D -. resultado inesperado .-> A
+	E -. alcance excesivo .-> B
+```
+
+## El método no te salva de ti mismo
+
+La mayor parte de la mala investigación no nace de una conspiración para falsificar datos. Nace de decisiones pequeñas que, tomadas una por una, parecen defendibles: detener la recolección cuando aparece un resultado, probar varias especificaciones, excluir un caso incómodo, elegir después qué resultado era el principal. El investigador puede hacer todo eso convencido de estar buscando la verdad.
+
+El problema es acumulativo. En un modelo formal, @ioannidis2005 mostró cómo la baja potencia, la flexibilidad, el sesgo y la selección de resultados reducen la credibilidad posterior de un hallazgo. @simmons2011 lo demostró mediante simulaciones y experimentos: la libertad no declarada para recolectar, analizar y reportar datos puede elevar mucho la tasa real de falsos positivos. Ninguno de los dos trabajos autoriza a decir que todo estudio es falso. Sí obliga a preguntar cuántas decisiones quedaron fuera del informe.
+
+Hay evidencia agregada compatible con esa preocupación. @head2015 encontró señales de *p-hacking* en distribuciones de valores $p$ de distintas disciplinas. Pero el mismo estudio halló valor evidencial y concluyó que el efecto del *p-hacking* sobre consensos meta-analíticos parecía relativamente débil. Esa segunda mitad suele desaparecer cuando alguien cita el artículo para anunciar el apocalipsis científico. El escepticismo también puede hacer trampa.
+
+<!-- ejemplo: canonico | proyecto de replicación de cien estudios de psicología -->
+
+El proyecto de reproducibilidad de psicología ofrece un caso más tangible. Replicó 100 estudios experimentales y correlacionales publicados en tres revistas. Los efectos de las réplicas fueron, en promedio, aproximadamente la mitad de los originales; según el indicador usado, el éxito de replicación también cambiaba [@osc2015]. No demuestra que "la psicología no sirve". Demuestra algo más útil: una publicación prestigiosa y un resultado significativo no cierran una pregunta.
+
+::: {.callout-important}
+## Honestidad no significa neutralidad perfecta
+
+No puedes investigar sin supuestos, decisiones ni valores. Honestidad intelectual significa exponerlos, someterlos a evidencia que podría incomodarte y limitar la conclusión a lo que el diseño permite. La objetividad útil no consiste en no tener perspectiva, sino en construir controles contra los errores previsibles de tu perspectiva.
+:::
+
+## Una política, varias preguntas correctas
+
+El fetichismo metodológico empieza cuando una técnica deja de ser una herramienta y se convierte en identidad. El investigador ya no pregunta qué necesita saber. Pregunta cómo puede usar su método favorito. Si tiene un martillo, cada problema solicita amablemente convertirse en clavo.
+
+<!-- ejemplo: latam-real | evaluación de Bolsa Escola y Bolsa Família en Brasil -->
+
+Mira el caso de Bolsa Escola/Família en Brasil. @glewwekassouf2012 compararon cambios entre escuelas que adoptaron el programa en momentos distintos y estimaron aumentos de matrícula, reducciones del abandono y mejoras modestas en promoción. Los autores advierten que su cálculo depende, entre otras cosas, del supuesto de que no hubo efectos indirectos sobre quienes no participaban; también señalan que los beneficios salariales proyectados podrían no superar los costos. Incluso si aceptamos la estimación de impacto, ese tipo de diseño no dice, por sí solo, cómo vivieron las familias la condicionalidad, qué problemas enfrentaron los municipios al implementarla o si el programa produciría iguales efectos en otro país.
+
+Esto no rebaja la evaluación de impacto. Le exige responder la pregunta para la que fue diseñada. Como advierten @deaton2018, la asignación aleatoria puede sostener una estimación dentro de la muestra experimental, pero no entrega automáticamente el mecanismo ni la generalización. La investigación acumulativa combina diseños, teoría y conocimiento del contexto. Decirlo no es una concesión a la investigación cualitativa. Es entender la inferencia.
+
+@tbl-intro-preguntas muestra por qué una política social no tiene "un método correcto" en abstracto. Tiene preguntas distintas, cada una con evidencia pertinente y límites propios.
+
+| Pregunta | Evidencia pertinente | Estrategia posible | Lo que queda abierto |
+|---|---|---|---|
+| ¿Cambió la asistencia escolar? | Registros comparables y contrafactual defendible | Experimento o diseño cuasiexperimental | Mecanismo y experiencia de los participantes |
+| ¿Cómo produjo el cambio? | Secuencia de decisiones y respuestas | *Process tracing*, entrevistas, análisis de implementación | Magnitud promedio del efecto |
+| ¿Quién quedó fuera? | Cobertura, no participación y trayectorias | Encuesta, registros y selección intencional de casos | Resultados no observados de quienes faltan |
+| ¿Qué significó la condición para las familias? | Relatos situados y prácticas cotidianas | Entrevistas o etnografía | Frecuencia poblacional sin otro diseño |
+| ¿Funcionará en otro lugar? | Comparación de contextos y mecanismos | Síntesis, casos comparados y nueva evaluación | Certeza automática sobre el traslado |
+
+: Una política puede generar preguntas diferentes sin que una invalide a las demás. {#tbl-intro-preguntas}
+
+<!-- ejemplo: latam-hipotetico | evaluación de un programa municipal peruano contra la deserción escolar -->
+
+Imagina ahora un programa municipal peruano contra la deserción escolar. El caso es hipotético. Los registros muestran que la asistencia subió, pero las entrevistas sugieren que parte del cambio ocurrió porque las familias temían perder otros beneficios. Un análisis puede estimar cuánto cambió la asistencia. Otro puede reconstruir el mecanismo. Otro debe preguntar si la presión fue aceptable. Integrar esas respuestas no contamina el rigor: evita confundir un número favorable con una política bien comprendida.
+
+::: {.callout-note}
+## Pluralismo sin vale todo
+
+Los métodos cuantitativos, cualitativos, comparados y mixtos no son intercambiables. Tampoco forman una jerarquía universal. Cada uno debe mostrar qué evidencia produce, qué inferencia autoriza y dónde falla. El pluralismo metodológico exige más justificación, no menos.
+:::
+
+## El argumento que une el libro
 
 Si este libro tiene una sola idea central, es esta:
 
-> **La investigación en ciencias sociales requiere honestidad intelectual: con tus datos, con tus sesgos, con tus limitaciones, y con tu lector.**
+> **La investigación en ciencias sociales requiere honestidad intelectual: con tus datos, con tus sesgos, con tus limitaciones y con tu lector.**
 
-Todo el contenido del libro vuelve a esta idea:
+La honestidad conecta decisiones que suelen enseñarse por separado. La pregunta exige admitir qué no sabes. La medición exige reconocer qué captura realmente un indicador. El método exige distinguir lo que puedes hacer de lo que te gustaría afirmar. La inferencia exige representar incertidumbre. La escritura exige contar también lo que debilita tu argumento.
 
-- Los paradigmas (@sec-paradigmas) exigen honestidad sobre tus supuestos filosóficos.
-- La pregunta de investigación (@sec-pregunta) exige honestidad sobre lo que realmente no sabes.
-- El marco teórico (@sec-marco-teorico) exige honestidad sobre las perspectivas que adoptas y las que ignoras.
-- El método (@sec-enfoques) exige honestidad sobre lo que puedes y no puedes hacer.
-- Los resultados (@sec-resultados) exigen honestidad sobre lo que encontraste, no lo que querías encontrar.
-- La escritura (@sec-escribir) exige honestidad con tu lector.
-- Y los errores (@sec-errores) son, casi siempre, faltas de honestidad (a veces inconscientes).
+Herramientas como el prerregistro ayudan porque separan lo planeado de lo descubierto después de mirar los resultados [@nosek2018]. No convierten una mala pregunta en buena ni un indicador defectuoso en válido. Del mismo modo, un valor $p$ no reemplaza el diseño, la magnitud del efecto, la transparencia ni el contexto [@wasserstein2016]. El ritual técnico no absuelve al investigador de razonar.
 
-## Aclaraciones importantes
+@fig-intro-honestidad representa la cadena mínima que usaré para examinar cada método. Una conclusión es defendible cuando el lector puede reconstruir cómo una pregunta llevó a cierta evidencia, cómo esa evidencia sostiene una afirmación y qué límites impiden decir más.
 
-No tengo intenciones de publicar el texto así que no tengo que cuidar el lenguaje formal de un manual académico (supongo que se habrán dado cuenta de ello). Así que esto le da la oportunidad al lector de distraerse en un libro poco técnico sobre una materia que suele ser bien aburrida. Ojalá que le cambie en algo su perspectiva.
+```{mermaid}
+%%| label: fig-intro-honestidad
+%%| fig-cap: "Cadena de una inferencia intelectualmente honesta. Cada paso debe ser visible para que el lector pueda evaluar la afirmación y sus límites. Elaboración propia."
+%%| fig-alt: "Diagrama de cinco pasos: pregunta, evidencia, inferencia, límites y comunicación al lector; una flecha de revisión vuelve desde límites hacia la pregunta."
+flowchart LR
+	A[Pregunta] --> B[Evidencia]
+	B --> C[Inferencia]
+	C --> D[Límites]
+	D --> E[Lector]
+	D -. obliga a revisar .-> A
+```
 
-El lenguaje inclusivo me parece que dificulta la lectura (y el objetivo de este ejercicio es lo contrario). Tampoco creo que sea la solución a los problemas serios de disparidad entre grupos humanos (ver el numeral 3 de nuevo). Así que usaré la norma actual de la Real Academia de la Lengua donde el masculino es genérico [@rae]. (Aquí una importante enseñanza sobre la investigación: las afirmaciones deben ser fundamentadas, y para ello, se ha de recurrir a la literatura académica previa, a la autoridad -como en este caso-, o a la evidencia empírica.)
+Este hilo reaparece en todo el recorrido. Los paradigmas de @sec-paradigmas exigen honestidad sobre los supuestos. La pregunta de @sec-pregunta exige honestidad sobre el vacío de conocimiento. La medición de @sec-medicion exige honestidad sobre el indicador. Los resultados de @sec-resultados exigen informar lo encontrado y no solo lo deseado. La escritura de @sec-escribir exige que el lector pueda seguir la cadena.
+
+::: {.callout-warning}
+## Una cita no es un escudo
+
+Acumular referencias no vuelve verdadera una afirmación. Una fuente cuenta cuando sostiene la frase concreta, conserva sus límites y puede ser revisada. Citar un estudio de Brasil para afirmar que una política funcionará igual en toda América Latina es ponerle bibliografía a una extrapolación, no justificarla.
+:::
 
 ## Cómo usar este libro
 
-Este libro se puede leer de varias maneras:
+Este es un *handbook*, no una novela de misterio. Puedes leerlo de principio a fin, pero no necesitas fingir que recordarás 58 capítulos en orden.
 
-**Secuencial (para el que empieza de cero):** Lee de la Parte I a la IV en orden. Cada capítulo construye sobre los anteriores.
+**Si estás empezando**, avanza de manera secuencial al menos hasta formular la pregunta, definir conceptos y escoger el diseño. Saltar directamente al análisis suele producir una respuesta sofisticada a una pregunta mal planteada.
 
-**Por necesidad (para el que ya está en el proceso):** Si estás escribiendo tu tesis y tienes un problema específico, ve directo al capítulo relevante. Cada capítulo es razonablemente autónomo, aunque hace referencias cruzadas.
+**Si ya estás investigando**, entra por el error que tienes enfrente. Si no sabes a quién generalizar, ve a @sec-muestreo. Si controlaste por todas las variables disponibles y ahora dudas del modelo, ve a @sec-dags. Si dos componentes de un estudio mixto se contradicen, no escondas el problema: ve a @sec-mixtos.
 
-**Como referencia (para el que ya sabe):** Usa la tabla de contenido y los ejercicios al final de cada capítulo como checklist de tu propio trabajo.
+**Si ya tienes experiencia**, usa tablas, figuras, advertencias y ejercicios como instrumentos de auditoría. El libro está diseñado para consulta no lineal; por eso cada capítulo define de nuevo la jerga indispensable y señala sus conexiones.
 
-### Estructura del libro
+@tbl-intro-estructura muestra el mapa completo. Las nueve partes siguen una lógica, pero cada una puede abrirse cuando el proyecto la necesite.
 
-| Parte | Capítulos | ¿De qué va? |
-|---|---|---|
-| **I. Los cimientos** | 1-4 | Qué es investigar, paradigmas, conceptos base, ética |
-| **II. El diseño** | 5-10 | Pregunta, literatura, marco teórico, hipótesis, enfoques, diseños |
-| **III. La ejecución** | 11-16 | Muestreo, recolección, análisis, evaluación de impacto, métodos comparados, visualización |
-| **IV. El cierre** | 17-20 | Escritura, resultados, errores comunes, qué sigue |
+| Parte | Capítulos | Pregunta que organiza la parte |
+|---|---:|---|
+| **I. Fundamentos** | 1-6 | ¿Qué significa producir conocimiento responsable? |
+| **II. El diseño** | 7-12 | ¿Qué quieres saber y cómo lo vuelves investigable? |
+| **III. Inferencia y causalidad** | 13-17 | ¿Qué puedes concluir a partir de la evidencia? |
+| **IV. Estrategias de diseño** | 18-22 | ¿Qué arquitectura conecta pregunta, casos y método? |
+| **V. Producción de datos** | 23-29 | ¿Cómo obtienes datos sin olvidar cómo fueron producidos? |
+| **VI. Análisis cuantitativo** | 30-36 | ¿Qué puede salir mal al estimar, predecir o comparar? |
+| **VII. Análisis cualitativo y comparado** | 37-42 | ¿Cómo sostienes interpretaciones, mecanismos y configuraciones? |
+| **VIII. Inteligencia artificial y LLMs** | 43-52 | ¿Cuándo la IA aporta evidencia, cuándo automatiza errores y cómo distingues ambas cosas? |
+| **IX. Comunicación y oficio** | 53-58 | ¿Cómo haces visible, reproducible y útil el trabajo? |
 
-### Convenciones del texto
+: Estructura de consulta del libro y pregunta central de cada parte. {#tbl-intro-estructura}
 
-A lo largo del libro vas a encontrar estos recuadros:
+Dos decisiones editoriales merecen aviso. Primero, el tono será informal, no descuidado. La metodología ya es bastante difícil sin envolverla en solemnidad innecesaria. Segundo, usaré el masculino genérico y evitaré duplicaciones, barras, `x` o `e`. Es una decisión de legibilidad del texto, no una teoría sobre la desigualdad ni una invitación a tratar a nadie con menos respeto.
+
+En un buen trabajo académico, la introducción se lee primero y suele terminar de escribirse al final. Tiene sentido: solo cuando conoces el argumento completo sabes qué puerta debía abrirlo. Este capítulo hará lo mismo durante la vida del libro. También tendrá que soportar revisión.
 
 ::: {.callout-tip}
 ## Ejercicio
-Actividades prácticas al final de cada capítulo. Hazlas. En serio. Leer sobre metodología sin aplicarla es como leer sobre natación sin meterse al agua.
-:::
 
-::: {.callout-note}
-## Para recordar
-Ideas clave que deberías tener presentes.
+Escribe en una página la cadena de tu proyecto: **pregunta → evidencia → inferencia → límites → lector**. Bajo cada flecha, anota qué supuesto permite dar el paso. Luego responde tres preguntas incómodas: ¿qué resultado te obligaría a cambiar de opinión?, ¿qué decisión analítica podrías tomar de más de una manera?, ¿qué afirmación de tu borrador excede hoy lo que tus datos permiten? Si no encuentras ninguna, todavía no terminaste el ejercicio.
 :::
-
-::: {.callout-warning}
-## Cuidado
-Errores comunes o trampas frecuentes.
-:::
-
-::: {.callout-important}
-## Reflexión
-Preguntas para pensar más allá de lo técnico.
-:::
-
-En un buen trabajo académico, la introducción se lee primero. Pero se escribe al final. Así que esta introducción fue, paradójicamente, lo último que escribí.

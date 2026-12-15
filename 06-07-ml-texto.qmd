@@ -6,9 +6,10 @@ Contenido planificado:
   que resuelve el 80% de la confusión
 - Sobreajuste, validación cruzada, fuga de datos (data leakage)
 - Por qué un modelo con 0.95 de exactitud puede ser inútil
-- Text-as-data: bolsa de palabras, topic models, embeddings
-- LLMs como instrumento de codificación y CÓMO VALIDARLOS
-  (conecta con @sec-codificacion y @sec-ia-investigacion)
+- Text-as-data: bolsa de palabras, modelos supervisados, topic models, embeddings
+- Representaciones de transformers sin convertir el capítulo en uno sobre IA generativa
+- Frontera explícita: codificación con LLMs → @sec-llm-codificacion;
+  prompts, RAG y agentes → @sec-rag-agentes
 - Bosques causales y efectos heterogéneos
 - CRÍTICA: cuándo ML es la herramienta correcta y cuándo es cargo cult
 - Referencias: Grimmer, Roberts & Stewart 2022; Athey & Imbens; Molina & Garip

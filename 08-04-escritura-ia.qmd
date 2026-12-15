@@ -1,0 +1,23 @@
+# Escribir con IA sin tercerizar el pensamiento {#sec-ia-escritura}
+
+<!-- ESQUELETO — Ronda 14. Objetivo: 4.000 palabras. Estado del arte 2026.
+Contenido planificado:
+- Ideación, esquema, reescritura, edición y traducción: riesgos diferentes
+- Generar contraargumentos y buscar puntos débiles sin inventar oposición
+- Falsa fluidez: una frase clara puede esconder una inferencia inexistente
+- Homogeneización de voz, clichés y pérdida de precisión disciplinaria
+- Traducción conceptual: cuándo mejorar el idioma cambia el significado
+- Citas y datos: el modelo nunca es la fuente del hecho que redacta
+- Autoría, responsabilidad y por qué un LLM no puede responder por el texto
+- Declarar usos materiales sin convertir la metodología en un diario de teclas
+- Dependencia y pérdida de habilidad: qué conviene seguir haciendo sin asistencia
+- Protocolos de revisión por afirmación, no solo corrección estilística
+- Cuándo la asistencia ahorra trabajo real frente a edición y traducción humanas
+- Conexión con @sec-escribir, @sec-resultados y @sec-ia-gobernanza
+- Ejemplo latinoamericano planificado: traducir un argumento con conceptos
+	institucionales propios de América Latina sin anglicanizar su significado
+-->
+
+## Un párrafo impecable también puede no decir nada
+
+La IA eliminó el costo de producir prosa académica que suena razonable. No eliminó el costo de tener un argumento. Confundir ambos logros es una forma muy eficiente de escribir veinte páginas vacías.

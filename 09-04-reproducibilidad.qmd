@@ -1,6 +1,6 @@
 # Reproducibilidad y flujo de trabajo {#sec-reproducibilidad}
 
-<!-- ESQUELETO — Ronda 14. Objetivo: 4.500 palabras.
+<!-- ESQUELETO — Ronda 16. Objetivo: 4.500 palabras.
 Contenido planificado:
 - Reproducibilidad vs. replicabilidad: no son lo mismo
 - Estructura de proyecto: datos crudos intocables, scripts numerados, salidas derivadas

@@ -1,0 +1,25 @@
+# LLMs como codificadores e instrumentos de medición {#sec-llm-codificacion}
+
+<!-- ESQUELETO — Ronda 15. Objetivo: 5.000 palabras. Estado del arte 2026.
+Contenido planificado:
+- Etiquetar texto con un LLM es una operación de medición, no magia cualitativa
+- Constructo, instrucciones, ejemplos y categorías como partes del instrumento
+- Gold standard, muestra de calibración y separación de desarrollo y evaluación
+- Acuerdo humano-humano, humano-modelo y modelo-modelo: qué comparación responde qué
+- Exactitud, F1, sensibilidad, especificidad y errores con distinto costo
+- Sensibilidad a prompt, orden, idioma, modelo, fecha y temperatura
+- Robustez a paráfrasis, inyección en el texto, ambigüedad y casos adversariales
+- Codificación inductiva: qué se pierde al imponer regularidades aprendidas
+- Variación dialectal, contexto latinoamericano y sesgo hacia categorías dominantes
+- Humano en el circuito: adjudicación, abstención y escalamiento de casos ambiguos
+- Revalidación después de cualquier cambio de modelo o instrucciones
+- Frontera: este capítulo diseña y calibra el instrumento; @sec-evaluacion-llm
+	evalúa sistemas completos, benchmarks, deriva y uso en producción
+- Conexión con @sec-medicion, @sec-codificacion, @sec-rigor-cuali y @sec-ml-texto
+- Ejemplo latinoamericano planificado: codificar entrevistas en variedades
+	regionales del español y comparar errores contra portugués brasileño
+-->
+
+## Tu prompt ya es parte del instrumento de medición
+
+Si cambiar tres palabras en las instrucciones cambia cientos de etiquetas, no tienes un codificador neutral. Tienes una escala inestable que responde en prosa.

@@ -1,0 +1,85 @@
+{
+  "case_class": {
+    "methodological_failure": "Diseño, medición, análisis o inferencia gravemente cuestionados sin alegar mala conducta.",
+    "ethical_controversy": "Intervención o práctica cuya ética fue controvertida de forma documentada, con posiciones registradas.",
+    "retracted_research": "Publicación con aviso formal de retractación.",
+    "adjudicated_ethics_breach": "Violación ética establecida en un registro oficial o histórico institucional.",
+    "declared_hoax_or_sting": "Material deliberadamente falso creado y documentado para probar controles científicos o editoriales.",
+    "adjudicated_misconduct": "Mala conducta atribuida mediante resolución institucional, regulatoria o judicial.",
+    "replication_failure": "Hallazgo debilitado por réplica o reanálisis independiente sin inferencia de fraude.",
+    "editorial_system_failure": "Fallo de revisión, edición o gobernanza que permitió contenido inválido o falso.",
+    "paper_mill_or_generated_paper": "Contenido producido en serie o algorítmicamente y presentado como investigación genuina."
+  },
+  "evidence_status": {
+    "official_finding": "Existe una resolución oficial.",
+    "editorial_action": "Existe retractación, corrección, expresión de preocupación u otra acción editorial.",
+    "documented_controversy": "Existen estudio, crítica y respuesta, sin adjudicación de mala conducta.",
+    "published_critique": "Existe crítica técnica verificable, pero no acción editorial.",
+    "declared_hoax": "Los responsables documentaron que el material era deliberadamente falso.",
+    "replication_evidence": "Existe réplica o reanálisis publicado."
+  },
+  "publication_status": {
+    "active": "La publicación sigue activa sin aviso localizado.",
+    "corrected": "La publicación tiene corrección.",
+    "expression_of_concern": "La publicación tiene expresión de preocupación.",
+    "retracted": "La publicación fue retractada.",
+    "withdrawn_or_replaced": "La versión fue retirada o reemplazada.",
+    "not_applicable": "El caso no corresponde a una publicación científica ordinaria."
+  },
+  "source_role": {
+    "primary_research": "Paper, datos, protocolo o material original.",
+    "official_notice": "Aviso editorial que corrige, retracta o modifica formalmente el estado de una publicación.",
+    "official_finding": "Informe institucional, regulatorio o judicial.",
+    "independent_reanalysis": "Reanálisis o réplica con evidencia revisable.",
+    "expert_critique": "Crítica técnica atribuida a un especialista.",
+    "author_or_institution_response": "Respuesta del autor, revista, IRB o institución.",
+    "specialist_journalism": "Reportaje que documenta y enlaza fuentes.",
+    "community_context": "Testimonio o investigación contextual de la comunidad afectada.",
+    "discovery_lead": "Fuente que sugiere un candidato sin establecer el caso.",
+    "hoax_documentation": "Documentación primaria de un hoax o sting.",
+    "metadata_record": "Registro estructurado usado para comprobar metadatos y relaciones editoriales depositadas."
+  },
+  "problem_code": {
+    "confounding": "Confusión no resuelta.",
+    "selection_bias": "Selección que distorsiona la estimación o comparación.",
+    "immortal_time_bias": "Tiempo inmortal o temporalidad incompatible con la inferencia.",
+    "causal_overclaim": "Lenguaje causal que excede el diseño.",
+    "reference_population": "Población de referencia inadecuada o incoherente.",
+    "measurement_validity": "Indicador o medición no sostienen el constructo.",
+    "model_misspecification": "Modelo que omite estructura indispensable o impone supuestos injustificados.",
+    "informed_consent": "Consentimiento inexistente, insuficiente o discutido.",
+    "risk_benefit": "Balance de riesgos y beneficios cuestionado.",
+    "justice_and_exploitation": "Distribución injusta de cargas o explotación de vulnerabilidad.",
+    "participant_harm": "Daño o riesgo material para participantes.",
+    "invalid_or_fabricated_data": "Datos cuya validez fue oficialmente cuestionada o establecidos como fabricados.",
+    "editorial_review_failure": "Controles editoriales no detectaron contenido inválido o deliberadamente falso.",
+    "machine_generated_nonsense": "Texto generado sin contenido científico presentado como paper.",
+    "deception": "Información relevante ocultada o tergiversada a participantes.",
+    "withholding_treatment": "Tratamiento disponible no ofrecido a participantes.",
+    "deliberate_pathogen_exposure": "Exposición o infección deliberada con un patógeno como parte del diseño.",
+    "vulnerable_population": "Protecciones insuficientes para una población vulnerable.",
+    "unclear_responsibility": "La invalidez está establecida, pero las fuentes no adjudican responsabilidad individual."
+  },
+  "source_type": {
+    "journal_article": "Artículo científico.",
+    "working_paper": "Documento de trabajo.",
+    "editorial_notice": "Retractación, corrección o aviso editorial.",
+    "institutional_report": "Informe o página institucional.",
+    "expert_blog": "Blog técnico de autor identificado.",
+    "news_report": "Periodismo general o especializado.",
+    "community_report": "Investigación o testimonio comunitario.",
+    "project_website": "Sitio primario de un proyecto o hoax.",
+    "metadata_record": "Registro estructurado de metadatos.",
+    "ethics_statement": "Declaración de comité ético o IRB."
+  },
+  "naming_basis": {
+    "bibliographic_authorship": "El nombre aparece solo por autoría bibliográfica del trabajo discutido.",
+    "historical_official_record": "El caso y las instituciones constan en un registro histórico oficial.",
+    "self_documented_hoax": "Los propios responsables documentaron el hoax o sting.",
+    "official_attribution": "Una resolución oficial atribuye responsabilidad individual."
+  },
+  "centrality": {
+    "primary": "Problema central para comprender el caso.",
+    "secondary": "Problema relevante pero no principal."
+  }
+}

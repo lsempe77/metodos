@@ -1,0 +1,26 @@
+# Integridad, privacidad, autoría y gobernanza {#sec-ia-gobernanza}
+
+<!-- ESQUELETO — Ronda 15. Objetivo: 5.000 palabras. Estado del arte 2026.
+Contenido planificado:
+- Asistencia legítima, uso declarable, negligencia y fraude: criterios operativos
+- Responsabilidad autoral: un modelo no puede consentir ni responder por errores
+- Políticas de revistas, universidades y financiadores: mapa 2024-2026
+- Qué uso declarar, con qué detalle y dónde
+- Datos personales, entrevistas, expedientes y secretos enviados a terceros
+- Consentimiento, comité de ética y reutilización no prevista de datos
+- Retención del proveedor, entrenamiento, jurisdicción y términos cambiantes
+- Propiedad intelectual, atribución, plagio y material protegido
+- Modelos locales, empresariales y públicos: matriz de riesgo, no solución universal
+- Desigualdad de acceso, dependencia de proveedores y concentración epistémica
+- Energía, agua, costo de inferencia y proporcionalidad entre modelo y tarea
+- Accesibilidad, discapacidad, conectividad, ancho de banda y barreras de costo
+- Soberanía de datos y capacidad institucional en universidades latinoamericanas
+- Gobernanza por niveles de riesgo, responsables, auditoría e incidentes
+- Conexión con @sec-etica, @sec-reproducibilidad y @sec-ia-escritura
+- Ejemplo latinoamericano planificado: elegir entre API y modelo local para
+	entrevistas sensibles bajo presupuesto y conectividad limitados
+-->
+
+## Pegar una entrevista confidencial en un chatbot también es compartir los datos
+
+La interfaz parece una hoja en blanco, pero del otro lado hay un proveedor, servidores, registros y términos de uso. La comodidad no modifica el consentimiento informado.

@@ -73,10 +73,11 @@ def book_chapters() -> list[str]:
 
 def chapter_targets() -> dict[int, int]:
     targets: dict[int, int] = {}
+    chapter_count = len(book_chapters())
     text = PLAN.read_text(encoding="utf-8")
     for match in re.finditer(r"(?m)^\|\s*(\d+)\s*\|.*\|\s*([0-9]+(?:\.[0-9]{3})?)\s*\|\s*$", text):
         chapter = int(match.group(1))
-        if 1 <= chapter <= 49:
+        if 1 <= chapter <= chapter_count:
             targets[chapter] = int(match.group(2).replace(".", ""))
     return targets
 

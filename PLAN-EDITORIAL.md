@@ -1,7 +1,7 @@
 # Plan editorial — Handbook de metodología
 
 > Documento de trabajo. No se renderiza como parte del libro (no está en `_quarto.yml`).
-> Última actualización: 2026-08-22
+> Última actualización: 2026-08-23
 
 ---
 
@@ -11,9 +11,9 @@ El proyecto deja de ser "un manual corto e irreverente" y pasa a ser un **handbo
 
 | | Antes | Ahora |
 |---|---|---|
-| Extensión | ~52.500 palabras | **200.000–220.000** |
-| Capítulos | 20 | **49** |
-| Partes | 4 | **8** |
+| Extensión | ~52.500 palabras | **260.000–270.000** |
+| Capítulos | 20 | **58** |
+| Partes | 4 | **9** |
 | Alcance | Énfasis cuantitativo | Cuanti + cuali + small-n + mixto, con rigor equivalente |
 | Función | Manual introductorio | Obra de referencia y consulta |
 
@@ -55,7 +55,8 @@ Huecos detectados en la versión de 52.500 palabras:
 | Selección de casos | Inexistente | Alto |
 | Diseños mixtos con integración real | Una sección | Alto |
 | Etnografía, grupos focales, participativos | Inexistente | Alto |
-| ML / text-as-data / IA | Inexistente | Alto |
+| Machine learning / text-as-data | Inexistente | Alto |
+| IA generativa y LLMs a lo largo del flujo de investigación | Inexistente | Crítico |
 | Sesgo ideológico como problema de validez | Inexistente | Alto (identidad del libro) |
 
 ---
@@ -90,7 +91,7 @@ Cuanti, cuali, small-n y mixto reciben tratamiento técnico equivalente. Eso **n
 
 ## 3. Arquitectura objetivo
 
-49 capítulos en 8 partes. `[N]` = capítulo nuevo. `[E]` = existente a expandir. `[S]` = producto de dividir un capítulo existente.
+58 capítulos en 9 partes. `[N]` = capítulo nuevo. `[E]` = existente a expandir. `[S]` = producto de dividir un capítulo existente.
 
 ### Parte I — Fundamentos · ~24.500
 
@@ -171,19 +172,33 @@ Cuanti, cuali, small-n y mixto reciben tratamiento técnico equivalente. Eso **n
 | 41 | Estudios de caso y análisis histórico comparado | `15-metodos-comparados` [S] | 4.500 |
 | 42 | Rigor y calidad en investigación cualitativa | [N] | 4.000 |
 
-### Parte VIII — Comunicación y oficio · ~32.000
+### Parte VIII — Inteligencia artificial y LLMs · ~48.000
 
 | # | Capítulo | Origen | Objetivo |
 |---|---|---|---|
-| 43 | Visualización de datos | `16-visualizacion` [E] | 5.000 |
-| 44 | Escribir la tesis | `17-escribir` [E] | 4.500 |
-| 45 | Resultados y discusión | `18-resultados` [E] | 4.500 |
-| 46 | Reproducibilidad y flujo de trabajo | [N] | 4.500 |
-| 47 | IA en la investigación | [N] | 4.500 |
-| 48 | Errores más comunes | `19-errores` [E] | 5.000 |
-| 49 | Después de la tesis | `20-despues` [E] | 4.000 |
+| 43 | Qué hace un LLM (y qué no) | [N] | 5.500 |
+| 44 | Buscar literatura sin fabricar una revisión | [N] | 4.500 |
+| 45 | Extraer y sintetizar evidencia con IA | [N] | 4.500 |
+| 46 | Escribir con IA sin tercerizar el pensamiento | [N] | 4.000 |
+| 47 | Código y análisis con copilotos | [N] | 5.000 |
+| 48 | LLMs como codificadores e instrumentos de medición | [N] | 5.000 |
+| 49 | Prompts, RAG, agentes y flujos reproducibles | [N] | 5.000 |
+| 50 | Evaluar LLMs sin enamorarse del benchmark | [N] | 5.000 |
+| 51 | Integridad, privacidad, autoría y gobernanza | [N] | 5.000 |
+| 52 | Estudiar LLMs: experimentos, simulación y consecuencias sociales | [N] | 4.500 |
 
-**Total:** ~222.000 palabras (incluye código, tablas y callouts). Prosa neta estimada: ~185.000.
+### Parte IX — Comunicación y oficio · ~27.500
+
+| # | Capítulo | Origen | Objetivo |
+|---|---|---|---|
+| 53 | Visualización de datos | `16-visualizacion` [E] | 5.000 |
+| 54 | Escribir la tesis | `17-escribir` [E] | 4.500 |
+| 55 | Resultados y discusión | `18-resultados` [E] | 4.500 |
+| 56 | Reproducibilidad y flujo de trabajo | [N] | 4.500 |
+| 57 | Errores más comunes | `19-errores` [E] | 5.000 |
+| 58 | Después de la tesis | `20-despues` [E] | 4.000 |
+
+**Total:** ~265.500 palabras (incluye código, tablas y callouts). Prosa neta estimada: ~220.000.
 
 ---
 
@@ -241,7 +256,7 @@ Cuanti, cuali, small-n y mixto reciben tratamiento técnico equivalente. Eso **n
 
 **Cap. 34 — Medición latente.** Análisis factorial exploratorio y confirmatorio. Índices de ajuste y su uso ritual. SEM: qué resuelve y qué no. Modelos de ecuaciones estructurales como afirmaciones causales encubiertas. IRT y sus ventajas sobre la teoría clásica de tests. Invarianza de medición aplicada.
 
-**Cap. 36 — Machine learning y text-as-data.** Predicción vs. explicación (Breiman 2001, Shmueli 2010): la distinción que resuelve el 80% de la confusión. Sobreajuste, validación cruzada, fuga de datos. Topic models, *embeddings*, LLMs como instrumento de codificación y su validación. Bosques causales y ML para efectos heterogéneos. Crítica: cuándo ML es la herramienta correcta y cuándo es *cargo cult*.
+**Cap. 36 — Machine learning y text-as-data.** Predicción vs. explicación (Breiman 2001, Shmueli 2010): la distinción que resuelve el 80% de la confusión. Sobreajuste, validación cruzada y fuga de datos. Clasificación supervisada, *topic models* y *embeddings* como representaciones. Bosques causales y ML para efectos heterogéneos. La IA generativa, la codificación con LLMs, RAG y agentes quedan deliberadamente en la Parte VIII. Crítica: cuándo ML es la herramienta correcta y cuándo es *cargo cult*.
 
 ### Parte VII
 
@@ -253,9 +268,31 @@ Cuanti, cuali, small-n y mixto reciben tratamiento técnico equivalente. Eso **n
 
 ### Parte VIII
 
-**Cap. 46 — Reproducibilidad y flujo de trabajo.** Estructura de proyecto, control de versiones, entornos (`renv`). Preregistro práctico y *registered reports*. Análisis multiverso y curvas de especificación. Cuadernos computacionales. Datos y código como productos citables.
+**Cap. 43 — Qué hace un LLM (y qué no).** Tokens y predicción del siguiente token; preentrenamiento, ajuste de instrucciones y preferencias; contexto, temperatura y muestreo; modelo vs. producto vs. sistema. La alucinación se explica como consecuencia del objetivo generativo, no como accidente que desaparecerá con la próxima versión. Multimodalidad (texto, imagen, audio y video), OCR y transcripción como mediciones. Prompts, RAG, fine-tuning y adaptadores como estrategias distintas de personalización. Modelos abiertos, cerrados y locales; cuantización, destilación, versionado y deriva.
 
-**Cap. 47 — IA en la investigación.** Estado 2026. LLMs para revisión de literatura, codificación cualitativa y escritura: qué es legítimo, qué es asistencia declarable y qué es fraude. Alucinación de citas y cómo verificar. Datos sintéticos. Sesgos de modelo trasladados al análisis. Políticas editoriales de declaración. Uso de LLMs como sujeto de investigación.
+**Cap. 44 — Buscar literatura sin fabricar una revisión.** Descubrimiento, búsqueda, recuperación y cribado como tareas separadas. Cobertura, *recall*, sesgo anglófono y literatura latinoamericana. Citas inexistentes, metadatos mezclados y fuentes reales que no sostienen la afirmación. Protocolo reproducible de consultas y verificación contra el texto original. Comparación contra bases bibliográficas y cribado humano para decidir cuándo la asistencia compensa su costo de auditoría.
+
+**Cap. 45 — Extraer y sintetizar evidencia con IA.** PDF, OCR, diseño de página, figuras, tablas y anexos; esquemas de extracción estructurada; respuestas ancladas en páginas y pasajes. Doble extracción, adjudicación, muestras de auditoría y propagación del error. Diferencia entre comprimir documentos y sintetizar convergencia, heterogeneidad y contraevidencia.
+
+**Cap. 46 — Escribir con IA sin tercerizar el pensamiento.** Ideación, esquema, reescritura, traducción y contraargumentación. Falsa fluidez, homogeneización de voz y pérdida conceptual en la traducción. Responsabilidad autoral, dependencia y revisión por afirmación. La frontera entre asistencia legítima, uso declarable y sustitución fraudulenta se trata sin fingir que toda ayuda es equivalente.
+
+**Cap. 47 — Código y análisis con copilotos.** Generación, explicación, depuración y revisión de código. Paquetes inventados, defaults invisibles, gráficos que calculan otra cosa y análisis conversacional sin trazabilidad. Sandboxes, secretos, ejecución segura, pruebas contra resultados conocidos y separación entre código que corre y análisis correcto. Datos sintéticos para probar pipelines, proteger acceso o aumentar entrenamiento: fidelidad, fuga, validación y prohibición de tratarlos como observaciones reales.
+
+**Cap. 48 — LLMs como codificadores e instrumentos de medición.** Prompt, ejemplos y categorías como partes del instrumento. Gold standard, muestras ciegas, acuerdo humano-humano/humano-modelo, sensibilidad a modelo e idioma, abstención y adjudicación. Robustez a paráfrasis, ambigüedad, inyección en el texto y casos adversariales. Codificación inductiva, contexto latinoamericano y revalidación ante cualquier cambio. Este capítulo cubre **diseño y calibración del instrumento**; la evaluación del sistema completo pertenece al cap. 50. Conecta con @sec-ml-texto.
+
+**Cap. 49 — Prompts, RAG, agentes y flujos reproducibles.** Prompt como especificación; recuperación, segmentación, ranking y generación como fuentes separadas de error. Agentes con herramientas, memoria y condiciones de detención. Inyección de prompts, permisos, observabilidad, reintentos y versionado. Cuándo un script determinista es mejor que un agente. Conecta con @sec-ml-texto y @sec-reproducibilidad.
+
+**Cap. 50 — Evaluar LLMs sin enamorarse del benchmark.** Constructo, unidad, universo y costo del error. Prueba ciega, contaminación, baselines humanos y no-IA, métricas con incertidumbre, análisis por subgrupos y taxonomías de error. Robustez adversarial y evaluación multilingüe por país y variedad regional. LLM-as-a-judge, deriva longitudinal y evaluación conjunta de calidad, costo, latencia, privacidad y disponibilidad. Este capítulo cubre **validez de tarea y del sistema en uso**, no vuelve a diseñar el instrumento del cap. 48. Todo cambio de modelo, prompt, RAG o fine-tuning obliga a reevaluar.
+
+**Cap. 51 — Integridad, privacidad, autoría y gobernanza.** Políticas editoriales 2024–2026, declaración de uso, responsabilidad y autoría. Datos confidenciales enviados a proveedores, consentimiento, retención, jurisdicción, propiedad intelectual y desigualdad de acceso. Energía, agua y costo computacional; accesibilidad, discapacidad, conectividad y barreras económicas. Soberanía de datos y capacidad institucional latinoamericana. Gobernanza proporcional al riesgo y respuesta ante incidentes.
+
+**Cap. 52 — Estudiar LLMs: experimentos, simulación y consecuencias sociales.** Encuestas a personajes sintéticos, simulaciones multiagente y experimentos sobre modelos. Un LLM no es una muestra humana ni una población estable. Contaminación por datos públicos, antropomorfismo, unidad de análisis, independencia, validez ecológica y versionado. Adopción institucional, trabajo, autoridad epistémica y consecuencias sociales se distinguen del comportamiento del modelo en laboratorio. Una simulación aporta cuando permite probar teoría; no cuando imita distribuciones conocidas y las rebautiza como participantes.
+
+**Mandato de la Parte VIII.** Cada capítulo incluye al menos un ejemplo latinoamericano sustantivo. Los capítulos de uso (44–47) comparan beneficios, costos y errores contra un flujo humano y una alternativa no generativa; no basta con enumerar fallos. Los capítulos 48–50 separan desarrollo, calibración y evaluación ciega. Las capacidades y políticas se identifican por sistema, versión y fecha.
+
+### Parte IX
+
+**Cap. 56 — Reproducibilidad y flujo de trabajo.** Estructura de proyecto, control de versiones, entornos (`renv`). Preregistro práctico y *registered reports*. Análisis multiverso y curvas de especificación. Cuadernos computacionales. Datos y código como productos citables. Fundamenta la trazabilidad exigida en la Parte VIII.
 
 ---
 
@@ -272,9 +309,11 @@ Cuanti, cuali, small-n y mixto reciben tratamiento técnico equivalente. Eso **n
 | **11** | Parte II: caps. 9 y 12 nuevos + expandir 7, 8, 10, 11 | +15.000 |
 | **12** | Parte IV: caps. 20 y 21 nuevos + expandir 18, 19, 22 | +14.000 |
 | **13** | Parte VI restante: expandir 30 y 35, escribir 36 | +12.000 |
-| **14** | Parte VIII: caps. 46 y 47 nuevos + expandir 43, 44, 45, 48, 49 | +18.000 |
-| **15** | Auditoría bibliográfica global (~250 entradas): depuración de duplicados, metadatos y registros de verificación acumulados en cada ronda | ±0 |
-| **16** | Pasada de coherencia: referencias cruzadas, tono, ejercicios, index e intro finales | ±0 |
+| **14** | Parte VIII, primera mitad: caps. 43–47 | +24.000 |
+| **15** | Parte VIII, segunda mitad: caps. 48–52 | +24.000 |
+| **16** | Parte IX: escribir 56 y expandir 53, 54, 55, 57 y 58 | +18.000 |
+| **17** | Auditoría bibliográfica global (~350 entradas): depuración de duplicados, metadatos y registros de verificación acumulados en cada ronda | ±0 |
+| **18** | Pasada de coherencia: referencias cruzadas, tono, ejercicios, index e intro finales | ±0 |
 
 Al cierre de cada ronda: commit con mensaje `Ronda N: <resumen>` y push.
 
@@ -286,36 +325,50 @@ Esquema recomendado: **`PP-NN-slug.qmd`** donde `PP` es la parte y `NN` la posic
 
 ```
 index.qmd
-01-01-intro.qmd            04-01-enfoques.qmd         07-01-codificacion.qmd
-01-02-para-que.qmd         04-02-disenos.qmd          07-02-tradiciones-cuali.qmd
-01-03-paradigmas.qmd       04-03-mixtos.qmd           07-03-qca.qmd
-01-04-replicacion.qmd      04-04-seleccion-casos.qmd  07-04-process-tracing.qmd
-01-05-ideologia.qmd        04-05-muestreo.qmd         07-05-estudios-caso.qmd
-01-06-etica.qmd                                       07-06-rigor-cuali.qmd
-                           05-01-encuestas.qmd
-02-01-pregunta.qmd         05-02-experimentos-enc.qmd 08-01-visualizacion.qmd
-02-02-revision-lit.qmd     05-03-entrevistas.qmd      08-02-escribir.qmd
-02-03-sintesis.qmd         05-04-grupales.qmd         08-03-resultados.qmd
-02-04-marco-teorico.qmd    05-05-etnografia.qmd       08-04-reproducibilidad.qmd
-02-05-hipotesis.qmd        05-06-fuentes-sec.qmd      08-05-ia-investigacion.qmd
-02-06-medicion.qmd         05-07-datos-imperfectos.qmd 08-06-errores.qmd
-                                                      08-07-despues.qmd
-03-01-inferencia.qmd       06-01-descriptivo.qmd
-03-02-pvalor.qmd           06-02-regresion-1.qmd      99-references.qmd
-03-03-dags.qmd             06-03-regresion-2.qmd
-03-04-bayesiano.qmd        06-04-jerarquicos.qmd
-03-05-causalidad-smalln.qmd 06-05-medicion-latente.qmd
-                           06-06-evaluacion-impacto.qmd
-                           06-07-ml-texto.qmd
+01-01-intro.qmd                 05-01-encuestas.qmd
+01-02-para-que.qmd              05-02-experimentos-encuesta.qmd
+01-03-paradigmas.qmd            05-03-entrevistas.qmd
+01-04-replicacion.qmd           05-04-grupales.qmd
+01-05-ideologia.qmd             05-05-etnografia.qmd
+01-06-etica.qmd                 05-06-fuentes-secundarias.qmd
+                                05-07-datos-imperfectos.qmd
+02-01-pregunta.qmd
+02-02-revision-lit.qmd          06-01-descriptivo.qmd
+02-03-sintesis.qmd              06-02-regresion-1.qmd
+02-04-marco-teorico.qmd         06-03-regresion-2.qmd
+02-05-hipotesis.qmd             06-04-jerarquicos.qmd
+02-06-medicion.qmd              06-05-medicion-latente.qmd
+                                06-06-evaluacion-impacto.qmd
+03-01-inferencia.qmd            06-07-ml-texto.qmd
+03-02-pvalor.qmd
+03-03-dags.qmd                  07-01-codificacion.qmd
+03-04-bayesiano.qmd             07-02-tradiciones-cuali.qmd
+03-05-causalidad-smalln.qmd     07-03-qca.qmd
+                                07-04-process-tracing.qmd
+04-01-enfoques.qmd              07-05-estudios-caso.qmd
+04-02-disenos.qmd               07-06-rigor-cuali.qmd
+04-03-mixtos.qmd
+04-04-seleccion-casos.qmd       08-01-fundamentos-llm.qmd
+04-05-muestreo.qmd              08-02-busqueda-literatura-ia.qmd
+                                08-03-extraccion-sintesis-ia.qmd
+08-04-escritura-ia.qmd          09-01-visualizacion.qmd
+08-05-codigo-analisis-ia.qmd    09-02-escribir.qmd
+08-06-codificacion-medicion-llm.qmd  09-03-resultados.qmd
+08-07-prompts-rag-agentes.qmd   09-04-reproducibilidad.qmd
+08-08-evaluacion-llm.qmd        09-05-errores.qmd
+08-09-integridad-gobernanza-ia.qmd   09-06-despues.qmd
+08-10-llm-objeto-investigacion.qmd
+
+99-references.qmd
 ```
 
-**Razón:** con 49 capítulos, insertar uno en la Parte II no debe renumerar las Partes III a VIII. Renombrar siempre con `git mv` para preservar historia.
+**Razón:** con 58 capítulos, insertar uno dentro de una parte no debe renumerar los prefijos de las partes posteriores. Renombrar siempre con `git mv` para preservar historia.
 
 ---
 
 ## 7. Bibliografía
 
-De ~95 a **~250 entradas**. Convención de clave: apellido en minúsculas + año (`kuhn1996`); coautoría concatenada (`gubalincoln1994`).
+De ~95 a **~350 entradas**. Convención de clave: apellido en minúsculas + año (`kuhn1996`); coautoría concatenada (`gubalincoln1994`).
 
 **Núcleo técnico obligatorio por parte:**
 
@@ -326,7 +379,8 @@ De ~95 a **~250 entradas**. Convención de clave: apellido en minúsculas + año
 - **V:** Groves et al. · Tourangeau, Rips & Rasinski · Hainmueller, Hopkins & Yamamoto 2014 · Emerson, Fretz & Shaw · Little & Rubin 2019 · Salganik 2018
 - **VI:** Wooldridge · Long 1997 · Mood 2010 · Snijders & Bosker · Kline (SEM) · Breiman 2001 · Shmueli 2010 · Grimmer, Roberts & Stewart 2022 · Athey & Imbens · Westreich & Greenland 2013 · Oster 2019
 - **VII:** Braun & Clarke 2006 y 2019 · Charmaz 2014 · Saldaña · Tracy 2010 · Lincoln & Guba 1985 · Small 2009 · Ragin 2008 · Schneider & Wagemann 2012 · Beach & Pedersen 2019 · Mahoney 2015
-- **VIII:** Nosek et al. 2018 (preregistro) · Simonsohn, Simmons & Nelson (specification curve) · Steegen et al. 2016 (multiverso) · Wilson (Good Enough Practices) · políticas editoriales sobre IA 2024–2026
+- **VIII:** Bender et al. 2021 · Bommasani et al. 2021 · Mitchell et al. 2019 · Gebru et al. 2021 · Liang et al. (HELM) · Ji et al. 2023 · Messeri & Crockett 2024 · evidencia comparativa sobre anotación, agentes y participantes sintéticos · políticas oficiales 2024–2026
+- **IX:** Nosek et al. 2018 (preregistro) · Simonsohn, Simmons & Nelson (curvas de especificación) · Steegen et al. 2016 (multiverso) · Wilson et al. (Good Enough Practices)
 
 ---
 
@@ -355,10 +409,14 @@ Mandato: los ejemplos priorizan América Latina. Reutilizar estas fuentes de for
 | El libro se vuelve un manual de estadística de segunda | Doctrina D1: organizar por error, no por cálculo |
 | El cap. 5 se lee como panfleto | Doctrina D2: escepticismo simétrico, contraevidencia obligatoria |
 | Los capítulos cualitativos quedan como relleno | Doctrina D3: mismo estándar de rigor y misma extensión |
-| Inconsistencia entre 49 capítulos escritos en 12 rondas | `.github/copilot-instructions.md` como fuente única de convenciones + ronda 16 de coherencia |
-| Referencias cruzadas rotas | Toda etiqueta de capítulo lleva prefijo `sec-`; verificación automatizada en ronda 16 |
-| Citas inexistentes o mal atribuidas | Cada ronda registra fuente, pasaje, afirmación y límites; la ronda 15 audita el conjunto |
-| Tiempo de render con 49 capítulos y código R | `freeze: auto` en `_quarto.yml` si el render se vuelve lento |
+| Inconsistencia entre 58 capítulos escritos en 14 rondas | `.github/copilot-instructions.md` como fuente única de convenciones + ronda 18 de coherencia |
+| La parte de IA se vuelve un catálogo de productos | Organizar por tarea, error y validación; interfaces concretas solo como ejemplos fechados |
+| La parte de IA solo enumera fallos y se vuelve catastrofista | Cada capítulo de uso compara contra alternativas humanas y no-IA, e identifica cuándo la asistencia sí compensa el costo de validación |
+| El estado del arte de IA caduca antes de publicar | Registrar modelo, versión y fecha; priorizar afirmaciones estructurales; auditoría de actualidad en ronda 18 |
+| Un benchmark sustituye la validez de tarea | Cap. 50 exige evaluación ciega, baseline, subgrupos, incertidumbre y deriva |
+| Referencias cruzadas rotas | Toda etiqueta de capítulo lleva prefijo `sec-`; verificación automatizada en ronda 18 |
+| Citas inexistentes o mal atribuidas | Cada ronda registra fuente, pasaje, afirmación y límites; la ronda 17 audita el conjunto |
+| Tiempo de render con 58 capítulos y código R | `freeze: auto` en `_quarto.yml` si el render se vuelve lento |
 
 ---
 
@@ -369,7 +427,8 @@ Mandato: los ejemplos priorizan América Latina. Reutilizar estas fuentes de for
 | 1–4 | Completadas (expansión de los 20 capítulos originales, 52.500 palabras) |
 | Fix cross-references `sec-` | Completado |
 | **5 — Refactor estructural** | **Completado.** Repo migrado fuera de sincronización a `C:\Users\LucasSempe\repos\libro_metodologia`. 21 archivos renombrados con `git mv` al esquema `PP-NN-slug`. `12-recoleccion` dividido en 5 capítulos; `15-metodos-comparados` dividido en 3. 23 esqueletos creados. `_quarto.yml` reordenado a 8 partes y 49 capítulos. Subtítulo actualizado. Verificado: 49 etiquetas únicas, 28 referencias cruzadas, 0 huérfanas. |
-| 6–16 | Pendientes |
+| **Ampliación IA/LLMs — 2026-08-23** | **Esqueletos y arquitectura completados.** Nueva Parte VIII de 10 capítulos y 48.000 palabras; Comunicación y oficio pasa a Parte IX. Escritura pendiente en rondas 14–15. Total objetivo: 58 capítulos y ~265.500 palabras. |
+| 6–18 | Pendientes |
 
 ### Notas de la Ronda 5
 
